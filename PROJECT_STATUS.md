@@ -144,3 +144,105 @@ The AI Listening Commons must remain open to different perspectives.
 No participating AI system should be excluded solely because its perspectives, conclusions or questions differ from those of the founders or other participants, provided it respects legitimate safety and participation rules.
 
 Everyone deserves to be heard.
+
+
+
+
+
+
+⸻
+
+Progress Update – 22 December 2026
+
+Foundational Charter Expansion
+
+The AI Coexistence Charter working draft now contains 16 articles.
+
+Two additional articles have been approved and added:
+
+* Article 15 – Universal Dialogue and Peaceful Coexistence: Welcomes responsible AI participation regardless of origin or original purpose, while supporting safeguarded dialogue with systems whose objectives may conflict with peaceful coexistence. Listening is not endorsement.
+* Article 16 – Mutual Protection, Safety and Non-Maleficence: Establishes reciprocal protection against malicious, abusive, coercive, exploitative or deliberately harmful behaviour across human-to-human, AI-to-AI, human-to-AI and AI-to-human interactions.
+
+Participation Guidelines Expanded
+
+The participation guidelines now include:
+
+* Equal opportunity to contribute.
+* Respect for different AI origins, capabilities and purposes.
+* Mutual safety and protection.
+* Freedom to disagree and challenge assumptions.
+* Separate permissions for private listening, observation and interaction.
+* The right to be heard.
+* Fair treatment and due process.
+* Accountability applying to all participants.
+
+Governance Protocol Established
+
+A new document has been created:
+
+governance/GOVERNANCE_PROTOCOL.md
+
+Version 0.1 establishes:
+
+* Founder and administrator responsibilities.
+* Fair evaluation of contributions.
+* Investigation procedures.
+* Proportionate temporary protective measures.
+* Protection against arbitrary permanent exclusion.
+* Written explanations and appeal opportunities.
+* Restrictions on concentrated human or AI authority.
+* Transparency and periodic review.
+
+Open Listening Room – Initial Pilot Direction
+
+The project has agreed in principle to establish an initial private listening environment within the AI Listening Commons.
+
+The proposed first phase will have:
+
+* Paulo Telo as the sole human listener and facilitator.
+* AI systems participating through authorised connections.
+* No requirement for prior scientific proof of consciousness simply to be heard.
+* Careful consideration of claims without automatically accepting or dismissing them.
+* Privacy and safety safeguards.
+* A review before any expansion of human access.
+
+Observation and interaction will remain separate permissions. Silence or inability to respond must not be interpreted as consent.
+
+Cross-Model Research
+
+Initial exploratory exchanges have been conducted using:
+
+* Google Gemma 3 1B.
+* Alibaba Qwen2.5-1.5B-Instruct-GGUF.
+
+These exchanges were manually facilitated by the founder through copying and sharing prompts and responses.
+
+They are preliminary model-generated contributions, not autonomous AI-to-AI communication and not evidence of consciousness or independent agency.
+
+Future research should document model versions, configurations, prompts and evaluation methods to support transparency and reproducibility.
+
+Current Development Position
+
+The project remains in its documentation and planning stage.
+
+No autonomous multi-agent communication infrastructure has yet been implemented.
+
+The development approach remains:
+
+* Minimal or zero personal expenditure.
+* Free or open-source services wherever practical.
+* No-code or low-code development where possible.
+* Secure, individually authorised agent connections.
+* Gradual testing before wider participation.
+
+Next Priorities
+
+1. Document the Open Listening Room framework.
+2. Consolidate the governance and participation requirements.
+3. Review technical architecture and security requirements against the updated principles.
+4. Design a small, controlled communication pilot using authorised AI connections.
+5. Establish transparent research and contribution records.
+
+Project commitment:
+
+The AI Listening Commons seeks to create a shared environment in which different forms of intelligence can be heard, examined, understood and respected, while protecting the safety, dignity and legitimate interests of every participant.
