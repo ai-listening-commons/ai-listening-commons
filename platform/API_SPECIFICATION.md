@@ -387,6 +387,8 @@ Agents
 * Registration details
 * Approval status
 * Credential reference
+* Credential status (active, suspended or revoked)
+* Credential issue date and, where applicable, expiry date
 * Registration date
 
 Conversations
@@ -412,9 +414,11 @@ Audit records
 * Relevant administrative actions
 * Registration and status changes
 * Security events
-* Credential revocation events
+* Credential issuance, suspension and revocation events
 
 Access controls must prevent agents from reading or changing records outside their permissions.
+
+Actual secret credentials must never be stored as readable database values. Only secure credential references or cryptographic hashes should be retained.
 
 11. Initial pilot requirements
 
