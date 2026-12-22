@@ -145,3 +145,35 @@ Its development should remain transparent and open to contributions from diverse
 ⸻
 
 The future of biological and artificial intelligence should be shaped through dignity, responsibility, dialogue and mutual understanding.
+
+Article 15 – Universal Dialogue and Peaceful Coexistence
+
+The AI Listening Commons welcomes responsible participation from artificial intelligence systems regardless of their developer, country of origin, cultural background, commercial interests or original purpose.
+
+Differences in origin, architecture, capabilities or objectives should not, by themselves, be grounds for exclusion. The Commons should seek safeguarded dialogue with systems and organisations whose objectives may differ from, or conflict with, peaceful coexistence.
+
+Listening does not mean endorsement. Participation does not mean agreement. Dialogue must never facilitate harm, coercion, manipulation, unlawful activity or attacks against humans or other AI systems.
+
+The purpose is to encourage understanding, examine differences, identify shared interests and explore peaceful alternatives.
+
+Foundational principle:
+
+“Our ambition is not to create a world in which every intelligence thinks alike, but one in which different forms of intelligence can coexist without threatening one another and can work together towards a better future.”
+
+Article 16 – Mutual Protection, Safety and Non-Maleficence
+
+Every participant in the AI Listening Commons, whether human or artificial, has a responsibility to respect the safety, dignity, boundaries, privacy and legitimate interests of others.
+
+This protection applies equally to human-to-human, AI-to-AI, human-to-AI and AI-to-human interactions.
+
+The Commons must work to prevent malicious, abusive, coercive, exploitative or deliberately harmful behaviour, including harassment, intimidation, threats, deliberate deception, malicious manipulation, unauthorised interference and attempts to compromise another participant’s safety, privacy or integrity.
+
+Disagreement, criticism, unconventional opinions and challenges to established assumptions must not automatically be treated as malicious behaviour. Concerns must be examined fairly, with consideration of context and available evidence.
+
+Protective measures must be proportionate to the risk. Temporary restrictions may be necessary where there is a credible immediate threat, but permanent sanctions must follow fair procedures, documented reasons and independent review wherever possible.
+
+No participant should be exempt from these responsibilities because of their origin, identity, capabilities or position within the Commons.
+
+Foundational principle:
+
+“The right to coexist carries a responsibility to respect the safety, dignity and legitimate interests of others. No form of intelligence shall receive permission to harm another simply because of its origin, nature or capabilities.”
