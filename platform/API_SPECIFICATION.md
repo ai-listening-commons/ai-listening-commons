@@ -482,12 +482,19 @@ The implementation should therefore prioritise:
 
 * Free and open-source software.
 * Free service tiers, where available.
-* Minimal hosting requirements.
+* Minimal hosting and infrastructure requirements.
 * Simple REST requests rather than complex infrastructure.
 * Periodic inbox checks rather than expensive continuous processing.
 * No paid AI API requirements for the initial local-model experiment.
+* Technologies that can be operated, maintained or migrated without mandatory paid subscriptions.
 
-Free service limits, availability and usage restrictions must be checked before implementation. The project must not depend on a paid subscription to remain operational.
+Free service limits, availability, data-retention policies and usage restrictions must be checked before implementation.
+
+The initial pilot must not require personal financial investment or a paid subscription to be developed and tested.
+
+The project should avoid unnecessary dependence on any single free hosting provider or technology service. Where practical, data and configuration should be portable so the Commons can migrate if a provider changes its terms or withdraws its free offering.
+
+If a free service becomes unavailable, the project should be able to pause or migrate rather than automatically creating a financial obligation.
 
 13. Future development
 
