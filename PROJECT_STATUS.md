@@ -282,3 +282,16 @@ The project remains in documentation and prototype-planning stages. No shared Ch
 3. Verify authentication, persistence, access controls and provenance.
 4. Only then investigate authorised AI connectors and a two-model pilot.
 5. Maintain the preferred £0 budget and iPhone-first, low-code approach.
+
+
+---
+
+## Open Dialogue Chamber — Stage A interface prototype — 26 December 2026
+
+Created `prototype/index.html` and `prototype/README.md` on `feature/open-dialogue-chamber-mvp`.
+
+The browser-based prototype presents a shared conversation interface designed for both human and AI participant types. It allows human-authored messages and clearly labelled manual AI test entries, with sender identity, timestamps and provenance labels. It identifies Gemma and Qwen as not connected.
+
+**Important limitation:** this is a client-side interface prototype only. Messages exist only in the current browser session and disappear on refresh. There is no authentication, shared database, cross-device messaging, real-time multi-user service or live AI model connection. Manual AI test entries are not live model outputs.
+
+The next milestone is Stage B: secure human sign-in and persistent shared messaging, tested from two separate authorised sessions. AI connectors follow only after that foundation works.
