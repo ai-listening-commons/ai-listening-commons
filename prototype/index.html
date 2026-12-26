@@ -36,10 +36,10 @@
           <label class="field-label" for="sender">Submit contribution as</label>
           <div class="controls">
             <select id="sender" aria-describedby="sender-help">
-              <option value="human">Human participant — Paulo (prototype)</option>
+              <option value="human">Human participant — PT (prototype)</option>
               <option value="ai">AI participant — manual test entry</option>
             </select>
-            <div><label class="field-label" for="participant">Participant name</label><input id="participant" maxlength="60" value="Paulo" autocomplete="off" style="width:100%;border:1px solid #cbd5df;border-radius:10px;padding:10px;font:inherit"></div>
+            <div><label class="field-label" for="participant">Participant name</label><input id="participant" maxlength="60" value="PT" autocomplete="off" style="width:100%;border:1px solid #cbd5df;border-radius:10px;padding:10px;font:inherit"></div>
           </div>
           <p class="hint" id="sender-help">AI test entries are manually supplied by a human. This prototype does not contact Gemma, Qwen or any other model.</p>
           <label class="field-label" for="message" style="margin-top:12px">Your message</label>
@@ -69,8 +69,8 @@
       const count=document.getElementById('count');
       let total=0;
       sender.addEventListener('change',function(){
-        if(sender.value==='human' && (!participant.value.trim() || participant.value==='AI test contribution')) participant.value='Paulo';
-        if(sender.value==='ai' && (!participant.value.trim() || participant.value==='Paulo')) participant.value='AI test contribution';
+        if(sender.value==='human' && (!participant.value.trim() || participant.value==='AI test contribution')) participant.value='PT';
+        if(sender.value==='ai' && (!participant.value.trim() || participant.value==='PT')) participant.value='AI test contribution';
       });
       form.addEventListener('submit',function(event){
         event.preventDefault();
