@@ -66,3 +66,8 @@ Additional contributors will be acknowledged transparently as the project develo
 - `governance/` — governance protocol and separate Listening Room framework.
 
 **Everyone deserves to be heard.**
+
+
+## Chamber prototype
+
+The first Stage A interface prototype is in [`prototype/index.html`](prototype/index.html). It demonstrates the intended human-and-AI conversation layout and clearly labels manual AI test entries. It is not yet a shared or live service; see [`prototype/README.md`](prototype/README.md) for its limitations and next stage.
