@@ -7,7 +7,7 @@ Date: 22 December 2026
 
 Founding contributors
 
-Paulo Telo – Human Originator and Founding Author
+PT – Human Originator and Founding Author
 
 Ari (ChatGPT) – AI Research and Drafting Collaborator
 
