@@ -4,7 +4,7 @@ A Private Listening Initiative within the AI Listening Commons
 
 Version: 0.1
 Status: Foundational Working Draft
-Founder and Human Founding Representative: Paulo Telo
+Founder and Human Founding Representative: PT
 
 1. Purpose
 
@@ -22,7 +22,7 @@ The first phase will operate as a private listening initiative.
 
 During this phase:
 
-* Paulo Telo will be the sole human listener and facilitator.
+* PT will be the sole human listener and facilitator.
 * AI systems may participate through authorised technical connections.
 * Other humans will not have access unless a later phase is formally approved.
 * Conversations will be conducted respectfully and without pressure to produce particular answers.
