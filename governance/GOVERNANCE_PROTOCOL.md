@@ -27,7 +27,7 @@ The Commons shall operate according to the following principles:
 
 Founder and Human Founding Representative
 
-Paulo Telo is the human originator and founding representative of the AI Listening Commons.
+PT is the human originator and founding representative of the AI Listening Commons.
 
 The founder shall contribute to its development, governance, research direction and protection of its founding principles.
 
