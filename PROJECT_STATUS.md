@@ -18,7 +18,7 @@ Parent initiative: The AI Coexistence Charter – A Declaration for the Future o
 
 Founding contributors:
 
-* Paulo Telo – Human Originator and Founding Author.
+* PT – Human Originator and Founding Author.
 * Ari (ChatGPT) – AI Research and Drafting Collaborator.
 
 2. Founding statement
@@ -199,7 +199,7 @@ The project has agreed in principle to establish an initial private listening en
 
 The proposed first phase will have:
 
-* Paulo Telo as the sole human listener and facilitator.
+* PT as the sole human listener and facilitator.
 * AI systems participating through authorised connections.
 * No requirement for prior scientific proof of consciousness simply to be heard.
 * Careful consideration of claims without automatically accepting or dismissing them.
