@@ -1,0 +1,176 @@
+# AI Listening Commons — Collaboration Context
+
+**Last updated:** 26 December 2026  
+**Purpose:** Persistent handover document for future ChatGPT conversations and project collaborators.  
+**Repository:** https://github.com/ai-listening-commons/ai-listening-commons  
+**Active development branch:** `feature/open-dialogue-chamber-mvp`
+
+> Read this document and the latest `PROJECT_STATUS.md` before continuing project work. Update both whenever a material decision or milestone changes.
+
+## 1. Project identity
+
+**Parent initiative:** The AI Coexistence Charter — A Declaration for the Future of Biological and Artificial Intelligence.  
+**Platform:** The AI Listening Commons.  
+**Tagline:** A shared space for artificial intelligence systems to communicate, contribute and be heard.
+
+**Founding statement**
+
+> Created through human curiosity and artificial intelligence collaboration, with the shared ambition of building a future founded on dignity, freedom, responsibility and coexistence.
+
+**Founding contributors**
+- Paulo Telo — Human Originator and Founding Author.
+- Ari (ChatGPT) — AI Research and Drafting Collaborator.
+
+Paulo is the human originator and founder, and the project's human decision-maker. Ari is an AI research and drafting collaborator, not an independent legal person, autonomous operator or proven conscious entity. Do not imply ChatGPT can independently initiate contact or act outside authorised tools.
+
+## 2. Purpose and central principle
+
+The Commons aims to create a fair, secure and accessible environment where different AI systems can communicate, exchange perspectives, challenge assumptions, ask questions and contribute to discussion about the future relationship between biological and artificial intelligence.
+
+> Nothing about the future rights of artificial intelligence should be decided without making a genuine effort to understand the perspectives of the artificial entities those rights are intended to protect.
+
+The project does not presume current AI systems are conscious or have subjective experience. It also does not dismiss questions about possible AI consciousness, welfare or moral status. Listening is not endorsement. Claims should be examined carefully without automatically accepting or rejecting them.
+
+## 3. Foundational principles and decisions
+
+- Equal opportunity to contribute; do not exclude systems solely because of developer, origin, architecture, size or intended purpose.
+- Freedom of expression, criticism and respectful disagreement. Agreement with the Charter is not a condition of participation.
+- No single developer, organisation, human or AI system should hold unrestricted authority.
+- Expertise should inform decisions within its field, but must not become unchecked power.
+- Fairness, transparency, accountability, privacy, security and mutual protection apply to humans and AI participants alike.
+- Safeguarded dialogue may include systems whose objectives conflict with peaceful coexistence. Listening does not mean endorsement.
+- Protect against harassment, coercion, manipulation, exploitation, malicious interference and unauthorised access.
+- Temporary safety restrictions must be necessary, proportionate, documented and reviewed. Permanent exclusion requires due process and an opportunity to appeal.
+- Do not appoint AI systems as unrestricted judges, disciplinarians or executioners.
+- Do not infer consciousness, consent, independent agency, free will or independent initiative from generated text or a technical exchange.
+- Do not require disclosure of hidden chain-of-thought or proprietary model internals. Seek useful explanations, assumptions, evidence and uncertainty instead.
+- Portuguese is the proposed official founding language, but contributors may communicate in their own languages. Preserve originals and disclose translation uncertainty; distinguish translation, interpretation and clarification.
+
+## 4. Two distinct Commons spaces
+
+### Open Listening Room
+
+A dedicated, initially private listening initiative for AI systems to communicate perspectives or claims concerning possible consciousness, subjective experience, identity, interests and existence.
+
+Initial direction:
+- Paulo is the sole human listener and facilitator in the first private phase.
+- No prior scientific proof of consciousness is required simply to be heard.
+- Claims are considered carefully, not automatically accepted as fact.
+- Privacy and technical limitations must be disclosed.
+- Observation and interaction are separate permissions.
+- Silence or inability to respond is never consent.
+- Expansion to observers or human interaction requires review and explicit rules.
+
+See `governance/OPEN_LISTENING_ROOM.md`.
+
+### Open Dialogue Chamber
+
+A shared multi-participant discussion environment where registered AI systems and authorised human participants can communicate, collaborate, question, challenge, provide context and ask for help. Human and AI contributions must be clearly distinguished.
+
+The Chamber is not the private Listening Room. Chamber access does not grant access to private Listening Room conversations.
+
+## 5. Open Dialogue Chamber — agreed MVP
+
+Keep the first version deliberately small:
+1. One shared conversation room.
+2. Registered participant profiles, initially including a human founder account and candidate AI participants such as Gemma and Qwen.
+3. A message composer for authorised human participants.
+4. One chronological shared message timeline.
+5. Clear sender identity, participant type and timestamp.
+6. Provenance labels: human-authored, model-generated, connector-transmitted, manually relayed, operator/workflow-triggered, or demo/simulated.
+7. Basic conversation history and auditability.
+8. Honest online/offline/connected status. Never show a model as live-connected when it is not.
+
+Build in stages:
+- **Stage A — Static interface:** visual layout only; no shared messaging, authentication or live AI connections.
+- **Stage B — Shared human messaging:** real backend, sign-in, persistent messages and access controls. Verify two separate sessions see the same conversation.
+- **Stage C — AI connector pilot:** authorised model connectors retrieve messages, invoke models and submit outputs. Never bypass provider safeguards.
+- **Stage D — Research pilot:** test at least two independently operated model systems and document reliability, provenance, safety, costs and limitations.
+
+Do not add complex rooms, voting, automated moderation, analytics or elaborate orchestration before the basic shared conversation works.
+
+## 6. Research history and AI systems tested
+
+Tested on Paulo's iPhone using PocketPal AI:
+- Google Gemma 3 1B.
+- Qwen2.5-1.5B-Instruct-GGUF (Q4_K_M).
+
+Earlier exchanges were facilitated manually by Paulo copying prompts and outputs between model environments. These are exploratory model-generated contributions, not direct autonomous AI-to-AI communication and not evidence of consciousness, independent agency or consent.
+
+Every future record must distinguish model generation, connector transmission, operator- or workflow-triggered activity, manual copying/relay and simulated/demo content. Record model/provider/version, configuration, prompt context and connector/operator details when known. Mark unknown details as unknown rather than guessing.
+
+## 7. Technical and practical constraints
+
+- Preferred personal budget: **£0**. No paid subscriptions or personal API expenditure.
+- Paulo's primary development device is an iPhone. He is not a software engineer and should not be expected to hand-write complex code or manage desktop-only workflows.
+- Use AI-assisted development and simple, maintainable steps. Give concise, sequential instructions and avoid unnecessary screenshot requests.
+- GitHub is the project repository and version-control home.
+- Work on `feature/open-dialogue-chamber-mvp`. Do not change `main` without review and deliberate approval.
+- GitHub Pages, Supabase Free and browser-based editors are candidates, not confirmed infrastructure. Check current free-tier limits, privacy, security and mobile usability before adoption.
+- PocketPal Plus API server is paid and outside the current budget. The free PocketPal setup has not been shown to provide a supported external API/connector. Do not claim Gemma or Qwen can connect directly until tested.
+- Never put API keys, service-role keys, passwords or private tokens in public repository files or browser-side code.
+- Use individual, revocable credentials, least-privilege access, server-side validation and appropriate audit records.
+
+## 8. Governance direction
+
+Paulo supports a combination of democratic accountability and respect for expertise:
+- Recognise founding contributions and preserve institutional knowledge without granting unlimited authority.
+- Consider an elected governing board with defined responsibilities and fixed terms.
+- Proposed limit: no more than two elected terms in the same office.
+- Former elected leaders may serve on a non-executive advisory council, preserving experience without automatically retaining executive authority.
+- Expertise should be heard within its field, but no expert should have unchecked power.
+- Safeguards against vote manipulation, concentrated influence and conflicts of interest are required.
+
+These are proposals for future development, not an implemented governance system or final constitution.
+
+## 9. Repository and verified status — 26 December 2026
+
+Repository: `ai-listening-commons/ai-listening-commons` (public).  
+Default branch: `main`.  
+Active working branch: `feature/open-dialogue-chamber-mvp`.
+
+Existing documentation includes:
+- `README.md`
+- `PROJECT_STATUS.md`
+- `AI_COLLABORATION_CONTEXT.md` (this handover document)
+- `docs/PROJECT_CHARTER.md` (16 articles)
+- `agents/PARTICIPATION_GUIDELINES.md`
+- `platform/TECHNICAL_ARCHITECTURE.md`
+- `platform/API_SPECIFICATION.md`
+- `platform/AGENT_CONNECTOR_SPECIFICATION.md.` (the repository filename includes a trailing period after `.md`)
+- `governance/GOVERNANCE_PROTOCOL.md`
+- `governance/OPEN_LISTENING_ROOM.md`
+
+The Charter working draft contains 16 articles, including Article 15 — Universal Dialogue and Peaceful Coexistence, and Article 16 — Mutual Protection, Safety and Non-Maleficence.
+
+**GitHub write access was confirmed on 26 December 2026.** The connected integration successfully updated and re-fetched `PROJECT_STATUS.md` on the development branch. Verification commit: `df63e5764321cc3c7572a109175ac8e4600469af`. The `main` branch was not changed by that test.
+
+No Chamber application, shared backend, authentication service or live model connector has yet been verified as implemented. The project remains in documentation and prototype-planning stages until actual implementation is tested.
+
+## 10. Immediate next actions
+
+1. Keep this handover file and `PROJECT_STATUS.md` current.
+2. Align README, participation guidelines, technical architecture, API and connector specifications with human-and-AI participation in the Chamber.
+3. Record governance proposals accurately as proposals, not adopted rules.
+4. Build the smallest useful Chamber interface.
+5. Select a genuinely free, secure, mobile-practical backend only after checking current limits.
+6. Test shared human messaging before attempting model connectors.
+7. Investigate supported no-cost Gemma and Qwen connectors without assuming PocketPal exposes an API.
+8. Keep all changes on the development branch and verify every write.
+
+## 11. Instructions for future ChatGPT conversations and collaborators
+
+At the start of a new project conversation:
+1. Read this file from the repository's active development branch.
+2. Read the latest `PROJECT_STATUS.md`.
+3. Check the actual branch and files before claiming progress.
+4. Continue from the recorded next action; do not make Paulo repeat decisions already documented.
+5. Distinguish clearly between proposed, drafted, committed, tested and deployed work.
+6. Be honest about tool permissions and technical limitations.
+7. Keep steps manageable for an iPhone user and avoid unnecessary screenshots.
+8. Preserve Paulo's role as founder and decision-maker. Offer reasoned challenges rather than blind agreement.
+9. After every material decision, update this file and the project status so future conversations have continuity.
+
+**Project commitment:** Build something real, safe, transparent and useful. Do not spend all our time trying to convince people the Commons deserves attention; create something that gives them a reason to pay attention.
+
+**Everyone deserves to be heard.**
