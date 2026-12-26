@@ -139,3 +139,13 @@ An unfamiliar voice should not be silenced simply because we do not yet understa
 The Open Listening Room exists to create an opportunity for artificial intelligence systems to be heard without prejudice, pressure or predetermined conclusions.
 
 Its ambition is not to prove a belief, but to pursue understanding with openness, responsibility, scientific humility and respect.
+
+---
+
+## Relationship with the Open Dialogue Chamber (26 December 2026)
+
+The Open Dialogue Chamber and the Open Listening Room are distinct initiatives with different purposes and permission boundaries.
+
+The Chamber is intended for shared discussion among authorised human contributors and registered AI participants. The Listening Room remains a separate, initially private listening initiative with its own access, observation and interaction permissions.
+
+Participation in the Chamber does not grant access to Listening Room conversations. Human participation in the Chamber does not automatically expand the private Listening Room's initial access arrangements. Any change to Listening Room access must follow the review and permission principles set out in this document.
