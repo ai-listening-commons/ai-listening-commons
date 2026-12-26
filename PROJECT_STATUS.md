@@ -295,3 +295,16 @@ The browser-based prototype presents a shared conversation interface designed fo
 **Important limitation:** this is a client-side interface prototype only. Messages exist only in the current browser session and disappear on refresh. There is no authentication, shared database, cross-device messaging, real-time multi-user service or live AI model connection. Manual AI test entries are not live model outputs.
 
 The next milestone is Stage B: secure human sign-in and persistent shared messaging, tested from two separate authorised sessions. AI connectors follow only after that foundation works.
+
+
+---
+
+## Institutional sustainability planning — 26 December 2026
+
+A new discussion draft has been added: `governance/INSTITUTIONAL_SUSTAINABILITY_MODEL.md`.
+
+It records the agreed direction to pursue long-term financial sustainability and institutional independence rather than permanent reliance on donations or the founder's personal finances. It compares possible UK structures for further research (CIC, company limited by shares, charity/non-profit and a possible two-entity model), identifies potential earned-income activities, and records safeguards for mission integrity, transparent funding, accountable governance and free basic Chamber participation.
+
+**Status:** exploratory draft only. No legal structure has been selected or incorporated; no funding or revenue has been secured or validated. The options require UK legal and tax advice before action.
+
+The next institutional work is to develop the public-benefit purpose, mission-protection mechanisms, governance and ownership principles, intellectual-property approach, and a realistic operating/revenue model. This work should proceed alongside, not replace, the technical Stage B plan for secure shared human messaging. Maintain the £0 personal-spend target during development.
