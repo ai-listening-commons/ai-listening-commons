@@ -246,3 +246,9 @@ Next Priorities
 Project commitment:
 
 The AI Listening Commons seeks to create a shared environment in which different forms of intelligence can be heard, examined, understood and respected, while protecting the safety, dignity and legitimate interests of every participant.
+
+---
+
+Repository access checkpoint – 26 December 2026
+
+The ChatGPT GitHub integration successfully updated this file on the feature/open-dialogue-chamber-mvp branch. This confirms write access to this repository through the connected integration. The main branch was not changed.
