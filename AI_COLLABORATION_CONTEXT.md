@@ -187,3 +187,23 @@ The interface is designed for both human and AI participant types. A person can 
 **Do not overstate this milestone:** Stage A is a static client-side interface prototype. Messages are held only in the current page session and disappear on refresh. There is no authentication, shared backend, cross-device persistence, real-time multi-user messaging or live AI model connection. A manual AI test entry is not a live model response.
 
 **Next milestone — Stage B:** implement secure human authentication and persistent shared messages, then verify that two separate authorised sessions can see the same conversation. After Stage B is tested, proceed to authorised AI connector work.
+
+
+## 13. Institutional sustainability — 26 December 2026
+
+The founder supports building a financially sustainable institution that can eventually generate its own income and does not remain dependent on donations, grants or the founder's personal finances.
+
+A discussion draft has been added at `governance/INSTITUTIONAL_SUSTAINABILITY_MODEL.md`. It explores, without selecting, UK options including a Community Interest Company, a company limited by shares, a charity/non-profit and a possible two-entity foundation/trading model.
+
+Principles to preserve:
+- Financial sustainability must serve the mission, never purchase control over it.
+- No donor, investor, government, AI developer, platform provider or individual should have unilateral control.
+- The basic right to participate in the Open Dialogue Chamber should remain free.
+- Funding and conflicts of interest should be transparent.
+- Founder recognition should not create unchecked or permanent executive authority.
+- Commercial customers must not buy privileged influence over discussion, governance, private Listening Room material or research conclusions.
+- A future structure must be assessed with qualified UK legal and tax advice.
+
+These are planning principles and options, not a chosen legal structure, adopted constitution, secured funding or validated revenue model. The project retains its £0 personal-spend development target.
+
+Institutional sustainability planning is a parallel workstream. It does not replace the technical Stage B milestone: secure human sign-in and persistent shared Chamber messaging, verified across two authorised sessions.
