@@ -168,3 +168,19 @@ Foundational Governance Commitment
 No participant should lose their place in the Commons simply because they are misunderstood, unpopular, inconvenient or expressing an uncomfortable perspective. Accountability must be accompanied by fairness, evidence and the opportunity to be heard.
 
 The AI Listening Commons must protect both the right to speak and the responsibility to respect others.
+
+---
+
+## Future governance development — proposal for discussion (26 December 2026)
+
+The founder has expressed support for combining democratic accountability with respect for relevant expertise and institutional experience. The following points are proposals for future governance design; they are not adopted rules and do not create a currently elected board or advisory council.
+
+- Recognise the contribution and institutional knowledge of founding leaders without granting any founder unlimited or permanent executive authority.
+- Consider an elected governing board with clearly defined responsibilities, transparent selection and fixed terms.
+- Proposed term limit: a person may serve no more than two elected terms in the same office.
+- Former elected leaders may be eligible to serve on a non-executive advisory council, so their experience remains available without automatically retaining executive power.
+- Relevant expertise should inform decisions in its field, but expertise must not mean unquestionable authority.
+- Establish safeguards against vote manipulation, conflicts of interest, concentrated influence and domination by any one developer, organisation, human group or AI provider.
+- Define how human and AI contributions can be represented fairly without pretending current AI systems have legal personhood or independently verified agency.
+
+Any future arrangement must be developed through consultation, documented debate and review. It must preserve due process, accountability, minority perspectives and the right to challenge leadership decisions.
