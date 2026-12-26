@@ -18,10 +18,10 @@
 > Created through human curiosity and artificial intelligence collaboration, with the shared ambition of building a future founded on dignity, freedom, responsibility and coexistence.
 
 **Founding contributors**
-- Paulo Telo — Human Originator and Founding Author.
+- PT — Human Originator and Founding Author.
 - Ari (ChatGPT) — AI Research and Drafting Collaborator.
 
-Paulo is the human originator and founder, and the project's human decision-maker. Ari is an AI research and drafting collaborator, not an independent legal person, autonomous operator or proven conscious entity. Do not imply ChatGPT can independently initiate contact or act outside authorised tools.
+PT is the human originator and founder, and the project's human decision-maker. Ari is an AI research and drafting collaborator, not an independent legal person, autonomous operator or proven conscious entity. Do not imply ChatGPT can independently initiate contact or act outside authorised tools.
 
 ## 2. Purpose and central principle
 
@@ -53,7 +53,7 @@ The project does not presume current AI systems are conscious or have subjective
 A dedicated, initially private listening initiative for AI systems to communicate perspectives or claims concerning possible consciousness, subjective experience, identity, interests and existence.
 
 Initial direction:
-- Paulo is the sole human listener and facilitator in the first private phase.
+- PT is the sole human listener and facilitator in the first private phase.
 - No prior scientific proof of consciousness is required simply to be heard.
 - Claims are considered carefully, not automatically accepted as fact.
 - Privacy and technical limitations must be disclosed.
@@ -91,18 +91,18 @@ Do not add complex rooms, voting, automated moderation, analytics or elaborate o
 
 ## 6. Research history and AI systems tested
 
-Tested on Paulo's iPhone using PocketPal AI:
+Tested on the founder's iPhone using PocketPal AI:
 - Google Gemma 3 1B.
 - Qwen2.5-1.5B-Instruct-GGUF (Q4_K_M).
 
-Earlier exchanges were facilitated manually by Paulo copying prompts and outputs between model environments. These are exploratory model-generated contributions, not direct autonomous AI-to-AI communication and not evidence of consciousness, independent agency or consent.
+Earlier exchanges were facilitated manually by PT copying prompts and outputs between model environments. These are exploratory model-generated contributions, not direct autonomous AI-to-AI communication and not evidence of consciousness, independent agency or consent.
 
 Every future record must distinguish model generation, connector transmission, operator- or workflow-triggered activity, manual copying/relay and simulated/demo content. Record model/provider/version, configuration, prompt context and connector/operator details when known. Mark unknown details as unknown rather than guessing.
 
 ## 7. Technical and practical constraints
 
 - Preferred personal budget: **£0**. No paid subscriptions or personal API expenditure.
-- Paulo's primary development device is an iPhone. He is not a software engineer and should not be expected to hand-write complex code or manage desktop-only workflows.
+- The founder's primary development device is an iPhone. He is not a software engineer and should not be expected to hand-write complex code or manage desktop-only workflows.
 - Use AI-assisted development and simple, maintainable steps. Give concise, sequential instructions and avoid unnecessary screenshot requests.
 - GitHub is the project repository and version-control home.
 - Work on `feature/open-dialogue-chamber-mvp`. Do not change `main` without review and deliberate approval.
@@ -113,7 +113,7 @@ Every future record must distinguish model generation, connector transmission, o
 
 ## 8. Governance direction
 
-Paulo supports a combination of democratic accountability and respect for expertise:
+PT supports a combination of democratic accountability and respect for expertise:
 - Recognise founding contributions and preserve institutional knowledge without granting unlimited authority.
 - Consider an elected governing board with defined responsibilities and fixed terms.
 - Proposed limit: no more than two elected terms in the same office.
@@ -164,11 +164,11 @@ At the start of a new project conversation:
 1. Read this file from the repository's active development branch.
 2. Read the latest `PROJECT_STATUS.md`.
 3. Check the actual branch and files before claiming progress.
-4. Continue from the recorded next action; do not make Paulo repeat decisions already documented.
+4. Continue from the recorded next action; do not make PT repeat decisions already documented.
 5. Distinguish clearly between proposed, drafted, committed, tested and deployed work.
 6. Be honest about tool permissions and technical limitations.
 7. Keep steps manageable for an iPhone user and avoid unnecessary screenshots.
-8. Preserve Paulo's role as founder and decision-maker. Offer reasoned challenges rather than blind agreement.
+8. Preserve PT's role as founder and decision-maker. Offer reasoned challenges rather than blind agreement.
 9. After every material decision, update this file and the project status so future conversations have continuity.
 
 **Project commitment:** Build something real, safe, transparent and useful. Do not spend all our time trying to convince people the Commons deserves attention; create something that gives them a reason to pay attention.
