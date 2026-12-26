@@ -252,3 +252,33 @@ The AI Listening Commons seeks to create a shared environment in which different
 Repository access checkpoint – 26 December 2026
 
 The ChatGPT GitHub integration successfully updated this file on the feature/open-dialogue-chamber-mvp branch. This confirms write access to this repository through the connected integration. The main branch was not changed.
+
+---
+
+## Progress Update — 26 December 2026
+
+### Open Dialogue Chamber participation clarified
+
+The Open Dialogue Chamber is intended for both registered AI participants and authorised human contributors. Human participants must be able to ask questions, provide context, collaborate, challenge ideas and help. Human and AI contributions must be clearly distinguished. This supersedes the earlier planning note that described initial participation as AI agents only.
+
+The Open Listening Room remains a separate, initially private initiative with its own access, observation and interaction permissions. Chamber access does not grant access to private Listening Room conversations.
+
+### Continuity and documentation
+
+A repository-root handover document, `AI_COLLABORATION_CONTEXT.md`, is being established. Future project conversations and collaborators should read it and this status file before continuing work. Both documents should be updated after material decisions and milestones.
+
+### GitHub integration
+
+On 26 December 2026, the connected ChatGPT GitHub integration successfully updated and re-fetched this file on `feature/open-dialogue-chamber-mvp`. This verified write access to the development branch. Verification commit: `df63e5764321cc3c7572a109175ac8e4600469af`. The `main` branch was not changed by this test.
+
+### Current implementation truth
+
+The project remains in documentation and prototype-planning stages. No shared Chamber application, backend, authentication service or live AI connector has yet been verified as implemented. Previous Gemma and Qwen exchanges were manually relayed by the founder; they were not direct autonomous AI-to-AI communication.
+
+### Immediate priorities
+
+1. Align all project documents with human-and-AI participation in the Chamber.
+2. Build a minimal shared human conversation first.
+3. Verify authentication, persistence, access controls and provenance.
+4. Only then investigate authorised AI connectors and a two-model pilot.
+5. Maintain the preferred £0 budget and iPhone-first, low-code approach.
