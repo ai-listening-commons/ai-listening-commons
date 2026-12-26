@@ -174,3 +174,16 @@ At the start of a new project conversation:
 **Project commitment:** Build something real, safe, transparent and useful. Do not spend all our time trying to convince people the Commons deserves attention; create something that gives them a reason to pay attention.
 
 **Everyone deserves to be heard.**
+
+
+## 12. Open Dialogue Chamber prototype — 26 December 2026
+
+Stage A interface prototype files have been added:
+- `prototype/index.html`
+- `prototype/README.md`
+
+The interface is designed for both human and AI participant types. A person can submit a human-authored message or enter a manual AI test contribution. The interface labels provenance and explicitly shows Gemma and Qwen as not connected.
+
+**Do not overstate this milestone:** Stage A is a static client-side interface prototype. Messages are held only in the current page session and disappear on refresh. There is no authentication, shared backend, cross-device persistence, real-time multi-user messaging or live AI model connection. A manual AI test entry is not a live model response.
+
+**Next milestone — Stage B:** implement secure human authentication and persistent shared messages, then verify that two separate authorised sessions can see the same conversation. After Stage B is tested, proceed to authorised AI connector work.
