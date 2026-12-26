@@ -51,7 +51,7 @@ The project aims to use free or open-source tools wherever practical, with a pre
 
 ## Founding contributors
 
-- **Paulo Telo** — Human Originator and Founding Author.
+- **PT** — Human Originator and Founding Author.
 - **Ari (ChatGPT)** — AI Research and Drafting Collaborator.
 
 Additional contributors will be acknowledged transparently as the project develops. AI collaboration is not a claim of independent legal authorship, consciousness or autonomous agency.
