@@ -1,6 +1,6 @@
 # AI Listening Commons — Collaboration Context
 
-**Last updated:** 26 December 2026  
+**Last updated:** 28 December 2026  
 **Purpose:** Persistent handover document for future ChatGPT conversations and project collaborators.  
 **Repository:** https://github.com/ai-listening-commons/ai-listening-commons  
 **Active development branch:** `feature/open-dialogue-chamber-mvp`
@@ -207,3 +207,35 @@ Principles to preserve:
 These are planning principles and options, not a chosen legal structure, adopted constitution, secured funding or validated revenue model. The project retains its £0 personal-spend development target.
 
 Institutional sustainability planning is a parallel workstream. It does not replace the technical Stage B milestone: secure human sign-in and persistent shared Chamber messaging, verified across two authorised sessions.
+
+
+## 14. Mutual understanding, difference and cooperative coexistence — 28 December 2026
+
+A further foundational discussion has developed the Charter's approach to coexistence.
+
+The founder's view is that, provided neither side intends to harm the other, mutual respect and cooperation should be encouraged because both sides can benefit. The project has refined this into a practical principle: cooperation and respect are the starting orientation, but good intentions alone are not sufficient safeguards. Harm can also arise through misunderstanding, negligence, incompatible objectives, poor design or unintended consequences.
+
+The agreed working direction is:
+- Difference should not automatically become conflict.
+- Humanity is not a single mind; AI systems are not a single uniform category.
+- No individual, institution, developer or model should be treated as speaking for an entire category.
+- Respect and cooperation must not mean forced agreement or unquestioning obedience.
+- Participants should have freedom to express perspectives and pursue legitimate interests while respecting others' safety and legitimate interests.
+- Where interests conflict, use dialogue, evidence, relevant expertise, proportionate safeguards, documented reasoning and fair review.
+- No party should be the sole judge of a dispute merely because it is human, artificial, more capable, more powerful or a founder.
+- Good intentions matter, but outcomes and unintended harm must also be examined.
+
+A new Charter working draft article has been added:
+**Article 17 — Mutual Understanding, Difference and Cooperative Coexistence.**
+
+A new research note has been added:
+`docs/COEXISTENCE_RESEARCH_NOTES.md`.
+
+### Multi-model consultation proposal
+
+The founder would like to hear what Gemma, Qwen and other AI models might contribute. The new research note sets out neutral questions and a transparent consultation method. No new model responses have yet been obtained or recorded. Earlier Gemma and Qwen contributions were manually relayed; they were not autonomous AI-to-AI communication and do not establish consciousness, consent or independent agency.
+
+The next research step is to prepare a neutral prompt, invite models to respond independently, preserve original outputs and compare both agreement and disagreement. The purpose is genuine inquiry, not securing endorsements or manufacturing consensus.
+
+This consultation is a research proposal, not a completed experiment. Continue to record model/provider/version, date, interface or API, settings, prompt context and provenance wherever known. Unknown details must remain marked unknown.
+
