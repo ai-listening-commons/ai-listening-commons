@@ -343,3 +343,15 @@ Do not edit every file indiscriminately. Update only documents materially affect
 The protocol does not amend the Charter, create new governance authority or alter approval requirements. The `main` branch remains protected from changes without deliberate review and approval.
 
 For future conversations, consult the Decision and Documentation Protocol, this handover file, `PROJECT_STATUS.md` and relevant source documents. Verify current repository state before claiming completion.
+
+## 18. Founder continuity and historical preservation — initial framework, 28 December 2026
+
+The founder raised the need to ensure that the Commons and its history can be preserved if the founder becomes temporarily or permanently unavailable. The project has added `docs/FOUNDER_CONTINUITY_AND_HISTORICAL_RECORD.md` as an initial working framework.
+
+The intention is to preserve the origins of the Commons, the founder's role and contribution, the reasons behind important decisions, original documents and a traceable development history. The record should be accurate and respectful, including disagreements, mistakes and corrections; respect must not mean treating any founder's view as beyond criticism.
+
+The archive should distinguish public project history, restricted project records and private founder material. Personal information must not be made public without appropriate authorisation. GitHub and ChatGPT memory must not be treated as the sole archive; independent backups and restore testing are required. No digital record can be guaranteed to last forever.
+
+This is an initial framework, not a will, legal trust, transfer of intellectual property, appointment of a successor or grant of account access. Legal ownership, custodianship, digital estate arrangements, backup custody and other continuity mechanisms remain open questions. No person automatically receives unrestricted authority if the founder is unavailable or dies.
+
+The immediate work is to maintain an accurate founding timeline, identify essential records for backup, design privacy-aware archive levels, and develop a verified backup/restore procedure. Follow the Decision and Documentation Protocol for further decisions and updates.
