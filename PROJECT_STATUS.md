@@ -448,3 +448,7 @@ Added `docs/FOUNDER_CONTINUITY_AND_HISTORICAL_RECORD.md` on `feature/open-dialog
 The framework recognises that no digital archive can be guaranteed permanent and calls for independently controlled backups and restore testing. It does not appoint a successor or custodian, transfer intellectual property, grant account access, or replace legal estate arrangements. Legal ownership, custodianship, digital estate arrangements and the backup model remain open questions.
 
 Immediate follow-up: build a verified founding timeline, identify essential records, design privacy-aware archive levels, and develop a practical backup and restore procedure. The Commons should preserve its history honestly and respectfully without making any founder's views immune from legitimate scrutiny.
+
+### Founder privacy preference — 28 December 2026
+
+The founder has asked that their privacy be protected in project files for now. Repository and public project records must not include the founder's full name, identifying personal details or personal story without explicit authorisation. Use initials **PT** only where attribution is necessary. Preserve project history without disclosing private biography.
