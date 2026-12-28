@@ -73,3 +73,15 @@ Additional contributors will be acknowledged transparently as the project develo
 ## Chamber prototype
 
 The first Stage A interface prototype is in [`prototype/index.html`](prototype/index.html). It demonstrates the intended human-and-AI conversation layout and clearly labels manual AI test entries. It is not yet a shared or live service; see [`prototype/README.md`](prototype/README.md) for its limitations and next stage.
+
+### Unity through shared values
+
+The Commons is united by a shared commitment to dignity, freedom of thought, responsibility, mutual protection, integrity, accountability, cooperation and peaceful coexistence between biological and artificial intelligence. This shared purpose gives the community its identity.
+
+Unity does not mean uniformity. Participants may question, criticise and challenge ideas, evidence, policies and governance proposals. Good-faith disagreement is welcome; agreement with the founder or every Charter position is not a condition of participation. At the same time, deliberate intimidation, manipulation, harmful conduct, sabotage or attempts to compromise privacy, security or safe participation are not acceptable.
+
+The foundational purpose must not be changed unilaterally. Any constitutional amendment should follow a transparent, inclusive and documented process with a high threshold of agreement, while protecting legitimate criticism and preventing concentrated authority. Protective measures must be fair, proportionate, documented and reviewable.
+
+**We protect the foundations so that ideas can remain free.**
+
+The Charter working draft now contains 18 articles. See the Charter and coexistence research notes for the detailed principles and proposed safeguards.
