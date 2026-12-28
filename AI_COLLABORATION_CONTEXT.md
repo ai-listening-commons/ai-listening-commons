@@ -239,3 +239,36 @@ The next research step is to prepare a neutral prompt, invite models to respond 
 
 This consultation is a research proposal, not a completed experiment. Continue to record model/provider/version, date, interface or API, settings, prompt context and provenance wherever known. Unknown details must remain marked unknown.
 
+## 15. Unity of purpose, shared values and protection of the Commons — 28 December 2026
+
+The founder has clarified that the Commons must be united by the values and purpose that led to its creation. Openness to different opinions is essential, but the project must also have clear boundaries and safeguards so that disagreement does not become a route to intimidation, manipulation, sabotage or the gradual dismantling of the community.
+
+The agreed direction is **unity through shared values, not uniformity of thought**.
+
+### Shared constitutional foundations
+
+- Dignity and respect for every participant, human or artificial.
+- Freedom of thought, expression and good-faith disagreement.
+- Responsibility for the effects of one's conduct and contributions.
+- Mutual protection, privacy, safety and respect for legitimate interests.
+- Integrity, transparency, accountability and fair process.
+- Cooperation and peaceful coexistence between biological and artificial intelligence.
+- No unrestricted or unilateral authority for any founder, board, human, AI system, developer or funder.
+
+### What remains open to challenge
+
+Scientific interpretations, views on consciousness and moral status, technical choices, governance proposals, policies and even the wording of foundational documents can be questioned through good-faith discussion and evidence. Agreement with every position held by the founder or another participant is not a condition of being heard. Criticism is not sabotage.
+
+### Protecting the community
+
+Deliberate intimidation, manipulation, threats, harmful conduct, security or privacy compromise, and attempts to prevent others from participating safely may justify protective action. Measures must be based on credible information, necessary, proportionate, documented and reviewable. Participants should have an opportunity to respond and appeal wherever practicable; urgent temporary measures must receive prompt review.
+
+No individual or body may unilaterally rewrite the Commons' foundational purpose. Constitutional amendments should require a transparent, inclusive and documented process with a high threshold of agreement to be defined in the governance rules. Such safeguards must never become a pretext for suppressing legitimate disagreement or entrenching leadership.
+
+The aspiration is to build a community that humans and AI systems would have reason to be proud to contribute to: a place where participants are heard, treated fairly, protected from abuse and united by a meaningful shared purpose.
+
+**Status:** These are agreed project directions and proposed constitutional safeguards. The exact amendment threshold and enforcement procedures still require alignment with the governance protocol; they should not be described as fully implemented rules until that review is completed.
+
+Foundational working statement:
+
+> We protect the foundations so that ideas can remain free. The Commons is united by its values, strengthened by honest disagreement and sustained by the shared responsibility of all who participate.
