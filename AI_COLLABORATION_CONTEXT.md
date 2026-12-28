@@ -328,3 +328,18 @@ Next: continue Stage B planning for secure human sign-in and persistent shared C
 ### Continuity instruction
 
 When starting a new conversation, read this file and the latest PROJECT_STATUS.md. Treat the two guiding statements above, the decision to park UN representation as a long-term aspiration, and the immediate governance consistency review as current agreed project context. Verify repository state before claiming any work has been completed.
+
+
+## 17. Decision and Documentation Protocol — adopted 28 December 2026
+
+The project has adopted `docs/DECISION_AND_DOCUMENTATION_PROTOCOL.md` as its standing procedure for recording substantive decisions.
+
+Core rule: **No substantive project decision is considered fully documented until its implications have been reflected in all relevant project records.**
+
+After a substantive decision, the workflow is to capture its wording, date, status and rationale; identify affected source documents; update relevant continuity records; check for contradictions or stale references; commit changes on `feature/open-dialogue-chamber-mvp`; re-fetch and verify every changed file; and report the changes and any outstanding items to the founder.
+
+Do not edit every file indiscriminately. Update only documents materially affected by the decision. Clearly distinguish agreed decisions, proposals, open questions, actions, completed and verified milestones, and superseded decisions. Never claim an implementation or document update that has not been verified.
+
+The protocol does not amend the Charter, create new governance authority or alter approval requirements. The `main` branch remains protected from changes without deliberate review and approval.
+
+For future conversations, consult the Decision and Documentation Protocol, this handover file, `PROJECT_STATUS.md` and relevant source documents. Verify current repository state before claiming completion.
