@@ -78,3 +78,10 @@ workflows or AI connectors.
 
 No deployment automation or live Supabase connection is configured by this
 documentation alone.
+
+
+## Read-only preflight before the first migration
+
+Before applying `20261228000100_commons_core.sql`, run the read-only query in `preflight/20261228_commons_core_preflight.sql` through the Supabase SQL Editor. It reports row counts, NULLs in columns that the migration will make required, orphaned conversation creator references, and whether `messages` or `audit_records` already exist. The query makes no changes. Review the complete result first; any non-zero NULL/orphan check or an unexpected existing target table requires investigation before migration. The query has not yet been run against the live project.
+
+Enabling the Supabase GitHub integration does not by itself execute database migrations. The Migrations page's CLI workflow remains a separate deployment mechanism. Do not run the core migration until the preflight is reviewed and the change is explicitly approved.
