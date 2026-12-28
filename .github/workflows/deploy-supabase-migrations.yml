@@ -1,0 +1,83 @@
+name: Deploy approved Supabase migrations
+
+on:
+  workflow_dispatch:
+    inputs:
+      live_preflight_confirmed:
+        description: "I ran the read-only Supabase preflight and reviewed the results."
+        required: true
+        type: boolean
+        default: false
+      confirm_live_deployment:
+        description: "I approve applying the pending migrations to the live Supabase project."
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: supabase-live-migrations
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Deploy reviewed database migrations
+    if: github.ref == 'refs/heads/feature/open-dialogue-chamber-mvp'
+    runs-on: ubuntu-latest
+    environment: supabase-production
+    env:
+      SUPABASE_PROJECT_REF: zvlgguvpammztszdwssa
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      SUPABASE_DB_PASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
+
+    steps:
+      - name: Require both manual confirmations
+        shell: bash
+        run: |
+          if [[ "${{ inputs.live_preflight_confirmed }}" != "true" ]]; then
+            echo "::error::The live database preflight has not been confirmed."
+            exit 1
+          fi
+          if [[ "${{ inputs.confirm_live_deployment }}" != "true" ]]; then
+            echo "::error::Live deployment has not been approved."
+            exit 1
+          fi
+
+      - name: Check required protected credentials
+        shell: bash
+        run: |
+          test -n "$SUPABASE_ACCESS_TOKEN" || {
+            echo "::error::Missing SUPABASE_ACCESS_TOKEN environment secret."
+            exit 1
+          }
+          test -n "$SUPABASE_DB_PASSWORD" || {
+            echo "::error::Missing SUPABASE_DB_PASSWORD environment secret."
+            exit 1
+          }
+
+      - name: Check out the approved development branch
+        uses: actions/checkout@v4
+        with:
+          ref: feature/open-dialogue-chamber-mvp
+
+      - name: Install Supabase CLI
+        uses: supabase/setup-cli@v1
+        with:
+          version: latest
+
+      - name: Link the intended Supabase project
+        shell: bash
+        run: |
+          supabase link \
+            --project-ref "$SUPABASE_PROJECT_REF" \
+            --password "$SUPABASE_DB_PASSWORD"
+
+      - name: Preview pending migrations
+        shell: bash
+        run: supabase db push --linked --dry-run
+
+      - name: Apply approved migrations to Supabase
+        shell: bash
+        run: supabase db push --linked --yes
