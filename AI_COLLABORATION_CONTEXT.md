@@ -311,13 +311,19 @@ The founder agreed to park the ambassador idea and proceed in a structured way. 
 5. Evaluate impact: define measurable indicators and welcome independent scrutiny, including findings that challenge the project's assumptions.
 6. Consider external engagement later: when there are concrete findings and a credible record, assess appropriate academic, research and international engagement. Do not approach organisations prematurely or claim recognition that has not been granted.
 
-### Immediate next action — governance consistency review
+### Governance consistency review — completed 28 December 2026
 
-The Governance Protocol was updated on the active development branch on 28 December 2026. Sections 12–17 were added, covering protected foundational values, protected disagreement and harmful conduct, constitutional amendments, independent review and conflicts of interest, emergency restrictions and outstanding implementation decisions.
+The Governance Protocol was reviewed against Charter Articles 15–18 and updated on feature/open-dialogue-chamber-mvp with five targeted clarifications:
 
-The next action is to review the current governance/GOVERNANCE_PROTOCOL.md against Charter Articles 15–18. Identify contradictions, duplication, missing safeguards and any unclear distinctions. Do not make further document changes until the review findings have been presented and the founder has agreed the proposed corrections.
+1. Article 15: explicitly protects participation regardless of developer, country of origin, cultural background, commercial interests, architecture, capabilities or original purpose. Restrictions must be based on specific conduct or credible risk, not category-based assumptions. Safeguarded dialogue is preferred where safe; listening is not endorsement.
+2. Article 16: aligns permanent-sanction language with the Charter by requiring fair procedures, documented reasons and independent review wherever possible. If independent review is unavailable, the limitation must be disclosed and an additional uninvolved internal check used where practicable.
+3. Article 18: adds integrity and explicitly protects the Commons' purpose among its foundational commitments.
+4. Ordinary policy changes: adds a documented process requiring reasons, implications, evidence/experience, notice, discussion and recorded decisions. The approving body and thresholds remain open; no new approval authority is implied until defined.
+5. Protected disagreement: clarifies that safety and anti-sabotage provisions must not suppress good-faith criticism, research, peaceful advocacy or proposals for change. Sabotage allegations require evidence of specific actions, not mere disagreement.
 
-After the consistency review, continue with the agreed technical Stage B planning and implementation sequence. Keep all changes on feature/open-dialogue-chamber-mvp; do not change main without review and deliberate approval.
+No new governance body, voting threshold, enforcement power or operational capability has been created. The Governance Protocol remains a foundational working draft; unresolved arrangements remain explicitly open. The Charter itself was not changed.
+
+Next: continue Stage B planning for secure human sign-in and persistent shared Chamber messaging, while maintaining the £0 preferred personal-spend target. Keep changes on feature/open-dialogue-chamber-mvp; main remains untouched.
 
 ### Continuity instruction
 
