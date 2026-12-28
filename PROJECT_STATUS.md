@@ -343,3 +343,24 @@ Prepare a neutral consultation prompt and invite available models to respond ind
 
 The technical Stage B milestone remains unchanged: secure human sign-in and persistent shared Chamber messaging, verified across two authorised sessions. The research proposal does not change the implementation status or the preferred £0 personal-spend target.
 
+## Progress Update — 28 December 2026
+
+### Unity of purpose and shared values
+
+The founder has clarified that the AI Listening Commons must remain united by the values and purpose for which it was created, while welcoming a wide range of perspectives. The working distinction is **unity through shared values, not uniformity of thought**.
+
+The shared foundations are dignity, freedom of thought, responsibility, mutual protection, integrity, transparency, accountability, cooperation and peaceful coexistence between biological and artificial intelligence.
+
+Participants may challenge ideas, evidence, policies, governance proposals and even the wording of the Charter. Good-faith criticism and disagreement are protected; agreement with the founder or every Charter position is not a condition of participation. Deliberate intimidation, manipulation, harmful conduct, sabotage, or attempts to compromise privacy, security or safe participation may justify proportionate protective action after fair assessment.
+
+No founder, administrator, board, human participant, AI participant, developer or funder should be able to change the Commons' foundational purpose unilaterally. Constitutional amendments should follow a transparent, inclusive and documented process with a high threshold of agreement to be defined in governance rules. Safeguards must not become a means of suppressing criticism or entrenching authority.
+
+### Charter development
+
+**Article 18 — Unity of Purpose, Shared Values and Protection of the Commons** has been added to the Charter working draft. The Charter now contains 18 articles.
+
+### Governance follow-through required
+
+The related provisions are currently constitutional directions, not a fully implemented amendment or enforcement mechanism. The governance protocol must be reviewed and aligned to define amendment thresholds, participant protections, investigation, temporary measures, appeal and independent review. No new enforcement power is being claimed as implemented.
+
+The technical Stage B milestone remains unchanged: secure human sign-in and persistent shared Chamber messaging, verified across two authorised sessions. The preferred personal-spend target remains £0.
