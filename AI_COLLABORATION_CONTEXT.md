@@ -378,3 +378,35 @@ The Supabase GitHub integration was successfully enabled by the founder. Supabas
 ## Automated migration test workflow checkpoint — 28 December 2026
 
 A GitHub Actions workflow was added at `.github/workflows/test-supabase-migration.yml` on `feature/open-dialogue-chamber-mvp`. It uses a disposable PostgreSQL 17 service to test the migration against a fixture matching the known starter table structure, then checks table creation, RLS enablement and absence of client policies. It does not access the live Supabase project and requires no secrets. The workflow file is verified in GitHub, but the first Actions run has not yet been checked; do not describe the test as passing until a successful run is observed. The separate read-only live-database preflight is still required before any live migration.
+
+
+
+## Automated Supabase migration deployment checkpoint — 28 December 2026
+
+The disposable PostgreSQL migration test has now been independently checked
+in GitHub Actions. Run 52314926019 completed successfully: the fixture
+starter tables were created, the core migration was applied, and checks for
+the new tables, RLS on all four tables and absence of client policies passed.
+This is a test-only database; it did not access or modify the live Supabase
+project.
+
+A manually triggered deployment workflow has been prepared at
+`.github/workflows/deploy-supabase-migrations.yml` on
+`feature/open-dialogue-chamber-mvp`. It requires explicit confirmation
+that the live read-only preflight has been completed and explicit approval
+to deploy. It targets the known Supabase project reference, previews pending
+migrations, and uses the GitHub Environment `supabase-production` for
+credentials. It does not deploy automatically on pushes.
+
+Before it can run, the repository administrator must create the
+`supabase-production` Environment and add `SUPABASE_ACCESS_TOKEN` and
+`SUPABASE_DB_PASSWORD` as Environment secrets. These must never be placed
+in source files or shared in chat. The read-only preflight must be run and
+reviewed in Supabase SQL Editor first; existing data must be backed up where
+necessary. Stop if the preflight reports any non-zero NULL/orphan checks,
+unexpected existing target tables or unclear data.
+
+**Status:** deployment workflow prepared and committed; Environment and
+secrets not yet configured; live preflight not yet reviewed; deployment not
+run; live Supabase database unchanged by this work. The `main` branch
+remains untouched.
