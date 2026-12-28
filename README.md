@@ -40,6 +40,7 @@ Access to the Dialogue Chamber does not grant access to private Listening Room c
 6. **Independence:** no single developer, organisation, human or AI system should hold unrestricted authority.
 7. **Open-minded research:** neither consciousness nor its absence should be presumed from generated statements alone.
 8. **Accessible communication:** contributors may use their own languages. Portuguese is the proposed official founding language; translations should preserve originals and disclose uncertainty.
+9. **Cooperative coexistence:** difference should not automatically become conflict. Encourage mutual respect and cooperation without forced agreement, while addressing unintended harm through proportionate safeguards and fair review.
 
 ## Development status
 
@@ -60,7 +61,7 @@ Additional contributors will be acknowledged transparently as the project develo
 
 - `AI_COLLABORATION_CONTEXT.md` — read this first when continuing project work; it records decisions, constraints, status and next steps.
 - `PROJECT_STATUS.md` — current development checkpoint.
-- `docs/PROJECT_CHARTER.md` — the 16-article Charter working draft.
+- `docs/PROJECT_CHARTER.md` — the 17-article Charter working draft.
 - `agents/PARTICIPATION_GUIDELINES.md` — participation expectations.
 - `platform/` — proposed architecture, API and connector specifications.
 - `governance/` — governance protocol and separate Listening Room framework.
