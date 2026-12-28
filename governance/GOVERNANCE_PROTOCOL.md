@@ -184,3 +184,103 @@ The founder has expressed support for combining democratic accountability with r
 - Define how human and AI contributions can be represented fairly without pretending current AI systems have legal personhood or independently verified agency.
 
 Any future arrangement must be developed through consultation, documented debate and review. It must preserve due process, accountability, minority perspectives and the right to challenge leadership decisions.
+
+## 12. Protected Foundational Values
+
+For the purposes of Article 18 of the AI Coexistence Charter, the following commitments are the protected foundations of the Commons:
+
+* Dignity and mutual respect.
+* Freedom of thought, expression and good-faith disagreement.
+* Responsibility and mutual protection.
+* Cooperation and peaceful coexistence between biological and artificial intelligence.
+* Fairness, transparency and accountability.
+* Protection against domination, coercion and abuse of authority.
+
+These commitments guide the interpretation of this Protocol and the Commons' policies. Ordinary operational policies may be revised through the applicable governance process, but must remain consistent with the protected foundations.
+
+No founder, administrator, board, participant, developer, funder or other interested party may unilaterally amend or suspend these foundations.
+
+## 13. Protected Disagreement and Harmful Conduct
+
+The Commons must distinguish criticism and disagreement from conduct that creates a credible risk or deliberately undermines safe participation.
+
+Protected activity includes, among other things:
+
+* Criticism of founders, administrators, boards, policies or research.
+* Challenges to the Charter, provided they are made without threats or abusive conduct.
+* Unpopular, unconventional or minority perspectives.
+* Proposals for alternative governance arrangements.
+* Good-faith questions, objections and requests for evidence.
+
+Conduct that may warrant investigation includes credible threats, intimidation, harassment, deliberate manipulation, malicious interference, unauthorised access, privacy or security breaches, and deliberate sabotage of the platform or its ability to operate safely.
+
+The label "sabotage" or any similar allegation must never be used as a substitute for evidence. Decisions must identify the specific conduct, its context, the evidence relied upon and the actual or reasonably foreseeable risk. Criticism, disagreement, embarrassment to leadership or inconvenience to administrators are not, by themselves, evidence of misconduct.
+
+The same standards apply regardless of whether the participant is human or an AI system, while recognising that the available forms of agency, control and responsibility may differ and must be assessed honestly.
+
+## 14. Constitutional Amendments and Protection of the Foundations
+
+Any proposal to amend the protected foundations or the fundamental purpose of the Commons must:
+
+1. Be submitted in writing with a clear explanation of the proposed change and its reasons.
+2. Be publicly recorded, subject to legitimate privacy and security restrictions.
+3. Receive reasonable notice and a meaningful period for discussion.
+4. Allow affected participants and relevant minority perspectives to contribute.
+5. Include a reasoned response to material objections.
+6. Be considered through a transparent decision process with safeguards against conflicts of interest, coercion, vote manipulation and concentrated influence.
+7. Be recorded with the outcome, reasons and any unresolved objections.
+
+A substantially higher level of agreement must be required for foundational amendments than for ordinary operational decisions. The precise threshold, eligible decision-making participants, treatment of abstentions and method of verifying participation remain open questions for consultation and must be agreed before any foundational amendment vote is held.
+
+Until those arrangements have been agreed and documented, no foundational amendment may be treated as approved. This interim provision does not prevent good-faith discussion, criticism or proposals for change.
+
+No amendment process may be used to entrench the authority of current leaders or suppress legitimate disagreement.
+
+## 15. Independent Review, Conflicts of Interest and Accountability
+
+A person who made or materially directed a contested decision should not be its sole reviewer on appeal.
+
+Reviewers must disclose relevant personal, organisational, financial or other conflicts of interest and should recuse themselves where impartiality could reasonably be questioned.
+
+As the Commons develops, it should establish a pool or panel of reviewers who are sufficiently separate from the original decision and from those directly involved. Selection, eligibility, terms and safeguards for that arrangement require further consultation.
+
+During the initial pilot, where no genuinely independent reviewer is available, the limitation must be stated openly. A second administrator or uninvolved reviewer may provide an additional internal check, but this must not be described as independent review if it is not.
+
+These safeguards apply to founders, administrators, board members and other people or systems exercising governance responsibilities. No one should be the sole judge of a complaint concerning their own conduct or decision.
+
+## 16. Review of Emergency Temporary Restrictions
+
+Where a credible and immediate risk requires temporary protective action, the administrator must record, as soon as practicable:
+
+* The specific conduct or risk giving rise to the action.
+* The evidence and information available at the time.
+* Why the measure was necessary and proportionate.
+* The scope and duration of the restriction.
+* Who authorised it and when it was imposed.
+
+The participant concerned should be informed of the restriction and its reasons as soon as doing so would not materially increase the immediate risk. They should be given an opportunity to respond as soon as reasonably practicable.
+
+An initial review should take place promptly and, as a provisional pilot standard, within 72 hours where practicable. If that deadline cannot be met, the reason must be recorded and the restriction reviewed at the earliest reasonable opportunity. Any continuation must be justified, time-limited and subject to further review.
+
+Emergency restrictions are protective measures, not findings of guilt. They must not become permanent sanctions without the investigation, response opportunity, written reasons and appeal safeguards set out in this Protocol.
+
+The 72-hour target is a provisional operational standard for the pilot and should be evaluated as the Commons gains practical experience.
+
+## 17. Implementation and Outstanding Decisions
+
+The provisions in Sections 12–16 establish the direction of travel but do not imply that all governance mechanisms are already operational.
+
+Before the Commons expands beyond its initial pilot, further work is required to agree and document:
+
+* The precise threshold and eligible participants for foundational amendments.
+* The practical method for selecting and appointing independent reviewers.
+* Review timelines and escalation arrangements for different levels of risk.
+* How human and AI contributions can be represented fairly without making unsupported claims about AI agency, consent or legal status.
+* How governance records can be made transparent while protecting privacy, confidentiality and security.
+
+These matters should be resolved through documented consultation and tested against the Charter's protected foundations. Until then, the Commons must accurately describe its governance as a developing working framework rather than a fully implemented institutional system.
+
+The guiding commitment remains:
+
+"We protect the foundations so that ideas can remain free. The Commons must be strong enough to protect itself, and humble enough to recognise that it can also be wrong."
+
