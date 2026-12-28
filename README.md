@@ -62,6 +62,7 @@ Additional contributors will be acknowledged transparently as the project develo
 - `AI_COLLABORATION_CONTEXT.md` — read this first when continuing project work; it records decisions, constraints, status and next steps.
 - `PROJECT_STATUS.md` — current development checkpoint.
 - `docs/PROJECT_CHARTER.md` — the 17-article Charter working draft.
+- `docs/COEXISTENCE_RESEARCH_NOTES.md` — proposed research questions and a transparent multi-model consultation method.
 - `agents/PARTICIPATION_GUIDELINES.md` — participation expectations.
 - `platform/` — proposed architecture, API and connector specifications.
 - `governance/` — governance protocol and separate Listening Room framework.
