@@ -90,3 +90,47 @@ Enabling the Supabase GitHub integration does not by itself execute database mig
 ## Automated migration test
 
 The workflow `.github/workflows/test-supabase-migration.yml` runs a migration test in a disposable PostgreSQL 17 database. It creates fixture starter tables, applies the core migration, and verifies that `messages` and `audit_records` exist, RLS is enabled on all four tables, and no client policies have been added. It runs on relevant pushes and pull requests and supports manual dispatch. It does not connect to the live Supabase project, deploy schema changes, or require Supabase secrets. The workflow is prepared but its first run must be checked before treating the test as passing.
+
+
+## Manual production deployment workflow — prepared 28 December 2026
+
+A manual GitHub Actions workflow is now prepared at
+`.github/workflows/deploy-supabase-migrations.yml`. It is restricted to
+`feature/open-dialogue-chamber-mvp`, targets the configured AI Listening
+Commons Supabase project reference, requires two explicit workflow-dispatch
+confirmations (live preflight completed and live deployment approved), uses
+the `supabase-production` GitHub Environment, previews pending migrations,
+and then applies them using the Supabase CLI.
+
+Before this workflow can run successfully, a repository administrator must
+create the GitHub Environment named `supabase-production` and add these
+Environment secrets in GitHub Settings → Environments:
+
+- `SUPABASE_ACCESS_TOKEN`: a Supabase personal access token.
+- `SUPABASE_DB_PASSWORD`: the database password for the intended Supabase
+  project.
+
+Create these secrets only in GitHub's Environment secret settings. Never put
+them in repository files, workflow YAML, issues, screenshots or chat. The
+project reference is an identifier, not a password.
+
+The workflow is **manual only**; it does not deploy on every push. It is
+configured to stop unless both confirmation inputs are true. The live
+read-only preflight in `preflight/20261228_commons_core_preflight.sql` must
+first be run and reviewed in Supabase SQL Editor. Any non-zero NULL/orphan
+check, unexpected existing target table, or uncertainty about existing data
+means stop and investigate; do not confirm deployment. Back up data first
+if any existing records need to be retained.
+
+The first deployment must be treated as a controlled operation. After the
+workflow is configured, inspect its dry-run output and confirm the target
+project before allowing the apply step. The workflow has been added to GitHub
+but has **not** been run against the live Supabase project. No secrets have
+been created or supplied by the assistant, and no live database changes have
+been made. The successful disposable-database test is separate from this
+deployment workflow.
+
+The GitHub Environment is an additional boundary for storing credentials.
+If required-reviewer protection is configured, understand GitHub's reviewer
+eligibility rules before relying on it; the two workflow confirmation inputs
+remain mandatory regardless.
