@@ -1,0 +1,78 @@
+# Supabase database setup and automation
+
+## Current position
+
+The AI Listening Commons repository is the source of truth for database
+structure. Supabase is the hosted database. SQL migrations are versioned in
+GitHub so changes can be reviewed, repeated and tracked rather than entered
+column-by-column in the dashboard.
+
+The first migration is:
+
+`supabase/migrations/20261228000100_commons_core.sql`
+
+It aligns the manually created `participants` and `conversations` tables,
+adds `messages` and `audit_records`, creates the core foreign keys and
+indexes, and enables Row Level Security (RLS).
+
+## Important safety boundary
+
+- The migration intentionally creates **no permissive client access policies**.
+- RLS without policies blocks ordinary `anon` and `authenticated` client
+  access. This is intentional until the project implements and tests the
+  mapping between Supabase Auth users and Commons participants.
+- Never put a database password, service-role key, access token or other
+  secret in this repository, the browser application, screenshots or chat.
+- The Supabase service-role key bypasses RLS and must remain server-side.
+- Do not connect a public frontend to these tables until the access policies
+  and authentication model have been reviewed and tested.
+- Do not enable automatic deployment until a protected GitHub secret and a
+  reviewed deployment workflow are in place.
+
+## Applying the first migration
+
+The migration is designed for the two starter tables created manually in
+the Supabase dashboard during the initial setup. Before applying it:
+
+1. Confirm the Supabase project is the AI Listening Commons project.
+2. Check whether either starter table contains any records. If
+   `participants.participant_type` contains NULL values, the migration's
+   `SET NOT NULL` will fail rather than invent participant types.
+3. If the project contains data you need, create and verify a backup first.
+4. Review the complete SQL file in this repository.
+5. Apply it once through Supabase SQL Editor, or later through the Supabase
+   CLI migration workflow. Do not paste it into an already-running query
+   without first opening a fresh query tab.
+6. Verify that all four tables exist and that RLS is enabled.
+
+The migration is wrapped in a transaction. If a statement fails, the
+transaction should roll back rather than leave a partially applied schema.
+
+## Current migration scope
+
+- `participants`: registered human and AI participant profiles.
+- `conversations`: Chamber discussion rooms.
+- `messages`: persisted messages, sender, participant type, provenance and
+  optional model/provider/connector metadata.
+- `audit_records`: minimal event records for later security and governance
+  review.
+
+This is a core schema foundation, not a complete production system. It does
+not yet implement sign-in, participant-to-auth-user mapping, conversation
+membership, client access policies, realtime subscriptions, moderation
+workflows or AI connectors.
+
+## Automation roadmap
+
+1. Keep migrations in GitHub and review them before applying.
+2. Use the Supabase CLI migration workflow for repeatable deployments.
+3. Add GitHub Actions only after the Supabase project reference and a
+   least-privilege deployment credential can be stored as protected GitHub
+   secrets. Never commit secrets.
+4. Require manual approval for production database deployments while the
+   project is an early pilot.
+5. Add automated schema checks and access-control tests before enabling
+   unattended deployment.
+
+No deployment automation or live Supabase connection is configured by this
+documentation alone.
