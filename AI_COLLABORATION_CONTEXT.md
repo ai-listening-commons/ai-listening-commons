@@ -359,3 +359,12 @@ The immediate work is to maintain an accurate founding timeline, identify essent
 ### Founder privacy preference — 28 December 2026
 
 The founder has asked that their privacy be protected in project files for now. Do not include their full name, identifying personal details or personal story in repository files or public project records without explicit authorisation. Use initials **PT** only where attribution is necessary. Keep the Commons' institutional history separate from private founder biography. Do not interpret the wish to preserve the founder's contribution as permission to publish personal information.
+
+
+## Supabase migration and automation checkpoint — 28 December 2026
+
+The founder approved work on the existing development branch `feature/open-dialogue-chamber-mvp`, keeping `main` untouched. A versioned core database migration was added at `supabase/migrations/20261228000100_commons_core.sql`, with instructions and safety boundaries in `supabase/README.md`.
+
+The migration is prepared but has **not** been applied to the live Supabase project. It aligns the manually created `participants` and `conversations` tables, adds `messages` and `audit_records`, and enables RLS without opening client access. Before application, preflight existing data for NULLs in fields being made required and for invalid creator references; back up data if needed. The migration must be reviewed and tested before use.
+
+Automation is not yet active: no Supabase CLI link, GitHub Actions workflow, project reference or deployment secret has been configured. The next safe step is to preflight the live starter tables and then apply the migration with the founder's approval. Never place Supabase secrets in repository files or public client code.
