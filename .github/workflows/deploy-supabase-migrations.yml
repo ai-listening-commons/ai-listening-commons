@@ -8,6 +8,14 @@ on:
         required: true
         type: boolean
         default: false
+      deployment_mode:
+        description: "Choose preview first. Choose apply only after reviewing a successful preview."
+        required: true
+        type: choice
+        options:
+          - preview
+          - apply
+        default: preview
       confirm_live_deployment:
         description: "I approve applying the pending migrations to the live Supabase project."
         required: true
@@ -40,8 +48,8 @@ jobs:
             echo "::error::The live database preflight has not been confirmed."
             exit 1
           fi
-          if [[ "${{ inputs.confirm_live_deployment }}" != "true" ]]; then
-            echo "::error::Live deployment has not been approved."
+          if [[ "${{ inputs.deployment_mode }}" == "apply" && "${{ inputs.confirm_live_deployment }}" != "true" ]]; then
+            echo "::error::Apply mode requires explicit live deployment approval."
             exit 1
           fi
 
@@ -77,5 +85,6 @@ jobs:
         run: supabase db push --remote --dry-run
 
       - name: Apply approved migrations to Supabase
+        if: inputs.deployment_mode == 'apply' && inputs.confirm_live_deployment
         shell: bash
         run: supabase db push --remote --yes
