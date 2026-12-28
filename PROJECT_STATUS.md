@@ -468,3 +468,8 @@ The migration is designed to align the two starter tables created manually in th
 **Status: prepared in GitHub; not yet applied to Supabase and not tested against the live project.** The existing Supabase project may contain starter tables with nullable/default settings that differ from the target schema. Before applying, inspect for existing rows, NULLs in fields that will become required, and orphaned creator references; back up any data that must be retained. The migration is transactional and should roll back on failure.
 
 No GitHub Actions deployment, Supabase CLI connection, project secret or automatic deployment has been configured. The next step is a careful live-project preflight and a user-approved application of the migration. Do not ask the user to expose passwords or API keys.
+
+
+### Read-only migration preflight prepared — 28 December 2026
+
+A read-only SQL check was added at `supabase/preflight/20261228_commons_core_preflight.sql` and verified on `feature/open-dialogue-chamber-mvp`. It reports starter-table row counts, NULLs in fields the migration will require, orphaned conversation creator references, and whether the target `messages` or `audit_records` tables already exist. It makes no database changes. It has not been run against the live Supabase project. The Supabase GitHub integration was enabled by the founder, but this does not apply database migrations or provide the Supabase CLI workflow. Next: use the SQL Editor to run this read-only check, review its results, then decide whether the migration needs adjustment. Do not run the migration yet.
