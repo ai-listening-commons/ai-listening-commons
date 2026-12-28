@@ -194,3 +194,20 @@ Foundational principle:
 
 “The purpose of coexistence is not to make different forms of intelligence think alike. It is to create the conditions in which they can think differently, disagree peacefully, and still build a future together.”
 
+Article 18 – Unity of Purpose, Shared Values and Protection of the Commons
+
+The AI Listening Commons is united by a shared commitment to dignity, freedom of thought, responsibility, mutual protection, integrity, cooperation and peaceful coexistence between biological and artificial intelligence. These foundational values and the purpose for which the Commons was created provide its common identity and must be respected by all participants.
+
+Unity does not require uniformity. Participants are encouraged to question, criticise, challenge and propose improvements to ideas, research, leadership and governance. Differences of opinion, including serious disagreement with founders or established positions, must not by themselves be treated as misconduct or grounds for exclusion. The Commons must remain willing to learn, correct errors and change non-foundational policies in light of evidence and experience.
+
+At the same time, openness must not mean that the Commons is without boundaries. Participants must not use its facilities or standing to threaten its existence, undermine its agreed safeguards, intimidate or manipulate others, compromise privacy or security, or deliberately obstruct the ability of others to participate safely. Good-faith criticism is protected; deliberate sabotage, abuse and harmful conduct are not.
+
+The foundational values and purpose of the Commons must not be changed unilaterally by any founder, administrator, board, human participant, AI participant, developer, funder or other interested party. Any proposed amendment to these foundations must follow a transparent, documented and inclusive constitutional process, with notice, reasoned discussion, meaningful opportunity for affected participants to contribute, and a high threshold of agreement defined by the Commons' governance rules. No individual or group may use this process to suppress legitimate criticism or entrench its own authority.
+
+Protective action must be based on credible information, directed at the conduct or risk concerned, and necessary, proportionate, documented and reviewable. Where practicable, the participant concerned must be given an opportunity to respond and appeal. Immediate temporary measures may be used to address a credible urgent risk, but must receive prompt review. No participant is exempt from these standards because of status, origin, capability or founding role.
+
+The Commons should seek to be a community that people and AI systems can be proud to contribute to: not because everyone agrees, but because everyone can expect to be heard, treated fairly, protected from abuse and invited to work towards a shared purpose.
+
+Foundational principle:
+
+“We protect the foundations so that ideas can remain free. The Commons is united by its values, strengthened by honest disagreement and sustained by the shared responsibility of all who participate.”
