@@ -35,9 +35,11 @@ The migration is designed for the two starter tables created manually in
 the Supabase dashboard during the initial setup. Before applying it:
 
 1. Confirm the Supabase project is the AI Listening Commons project.
-2. Check whether either starter table contains any records. If
-   `participants.participant_type` contains NULL values, the migration's
-   `SET NOT NULL` will fail rather than invent participant types.
+2. Check whether either starter table contains records. The migration will
+   stop rather than invent values if required fields contain NULLs, or if a
+   non-NULL `conversations.created_by` value does not match a participant.
+   In particular, check `participants.participant_type`, both `created_at`
+   columns, `conversations.title`, and creator references.
 3. If the project contains data you need, create and verify a backup first.
 4. Review the complete SQL file in this repository.
 5. Apply it once through Supabase SQL Editor, or later through the Supabase
