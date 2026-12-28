@@ -425,3 +425,18 @@ The next priority is to continue Stage B planning for secure human sign-in and p
 6. Revisit external and international engagement only when concrete findings and legitimacy justify it.
 
 The technical Stage B milestone remains: secure human sign-in and persistent shared Chamber messaging, verified across two separate authorised sessions. The preferred personal-spend target remains £0. All work remains on the development branch; main is untouched.
+
+
+---
+
+## Project procedure adopted — 28 December 2026
+
+### Decision and Documentation Protocol
+
+Created `docs/DECISION_AND_DOCUMENTATION_PROTOCOL.md` and recorded it in the collaboration handover.
+
+The adopted working rule is that every substantive project decision must be reflected in all relevant project records before it is considered fully documented. The workflow includes classifying the decision accurately, updating affected source and continuity documents, checking consistency, committing on the active feature branch, re-fetching and verifying changes, and reporting completion and outstanding items.
+
+This is a targeted update rule, not a requirement to edit every file after every discussion. Proposals and open questions must not be presented as approved decisions; planned capabilities must not be described as implemented. The protocol does not amend the Charter or create new governance authority.
+
+The active branch remains `feature/open-dialogue-chamber-mvp`; `main` remains untouched.
