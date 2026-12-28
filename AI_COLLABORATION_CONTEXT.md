@@ -368,3 +368,8 @@ The founder approved work on the existing development branch `feature/open-dialo
 The migration is prepared but has **not** been applied to the live Supabase project. It aligns the manually created `participants` and `conversations` tables, adds `messages` and `audit_records`, and enables RLS without opening client access. Before application, preflight existing data for NULLs in fields being made required and for invalid creator references; back up data if needed. The migration must be reviewed and tested before use.
 
 Automation is not yet active: no Supabase CLI link, GitHub Actions workflow, project reference or deployment secret has been configured. The next safe step is to preflight the live starter tables and then apply the migration with the founder's approval. Never place Supabase secrets in repository files or public client code.
+
+
+## Read-only migration preflight checkpoint — 28 December 2026
+
+The Supabase GitHub integration was successfully enabled by the founder. Supabase's Database Migrations page still presents CLI instructions; the integration does not itself apply the repository migration. A read-only preflight query was added and verified at `supabase/preflight/20261228_commons_core_preflight.sql`. It checks existing starter-table row counts, relevant NULLs, orphaned creator references and pre-existing target tables. It makes no changes and has not yet been run against the live database. The next step is to run this query through Supabase SQL Editor and inspect the results. Do not apply `commons_core` until the preflight has been reviewed and the founder explicitly approves.
