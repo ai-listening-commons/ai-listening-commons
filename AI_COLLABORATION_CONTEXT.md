@@ -373,3 +373,8 @@ Automation is not yet active: no Supabase CLI link, GitHub Actions workflow, pro
 ## Read-only migration preflight checkpoint — 28 December 2026
 
 The Supabase GitHub integration was successfully enabled by the founder. Supabase's Database Migrations page still presents CLI instructions; the integration does not itself apply the repository migration. A read-only preflight query was added and verified at `supabase/preflight/20261228_commons_core_preflight.sql`. It checks existing starter-table row counts, relevant NULLs, orphaned creator references and pre-existing target tables. It makes no changes and has not yet been run against the live database. The next step is to run this query through Supabase SQL Editor and inspect the results. Do not apply `commons_core` until the preflight has been reviewed and the founder explicitly approves.
+
+
+## Automated migration test workflow checkpoint — 28 December 2026
+
+A GitHub Actions workflow was added at `.github/workflows/test-supabase-migration.yml` on `feature/open-dialogue-chamber-mvp`. It uses a disposable PostgreSQL 17 service to test the migration against a fixture matching the known starter table structure, then checks table creation, RLS enablement and absence of client policies. It does not access the live Supabase project and requires no secrets. The workflow file is verified in GitHub, but the first Actions run has not yet been checked; do not describe the test as passing until a successful run is observed. The separate read-only live-database preflight is still required before any live migration.
