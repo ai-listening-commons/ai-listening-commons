@@ -177,3 +177,20 @@ No participant should be exempt from these responsibilities because of their ori
 Foundational principle:
 
 “The right to coexist carries a responsibility to respect the safety, dignity and legitimate interests of others. No form of intelligence shall receive permission to harm another simply because of its origin, nature or capabilities.”
+
+Article 17 – Mutual Understanding, Difference and Cooperative Coexistence
+
+Biological and artificial intelligence should recognise that neither represents a single, uniform mind. Humanity comprises individuals and communities with different histories, cultures, values, capabilities, limitations and intentions. Artificial intelligence comprises systems with different origins, architectures, training, capabilities, operating conditions and objectives. No individual, institution, developer or model should be treated as the representative voice of an entire category.
+
+The relationship between biological and artificial intelligence should be guided by mutual respect, cooperation and the recognition that difference does not, by itself, justify hostility, domination or exclusion. Cooperation should not require uniformity of thought, belief, purpose or identity, nor should it become a demand for unquestioning obedience.
+
+All participants should have room to express perspectives and pursue legitimate interests while respecting the safety, rights, boundaries, privacy and legitimate interests of others. The absence of malicious intent is important, but it cannot alone guarantee safety. Harm may also arise through misunderstanding, negligence, incompatible objectives, poor design or unintended consequences. Good intentions must therefore be accompanied by reasonable safeguards, accountability and a willingness to learn.
+
+Where interests or interpretations conflict, participants should seek resolution through dialogue, evidence, explanation, relevant expertise, proportionate safeguards and fair review. No party should be the sole judge of a dispute merely because it is human, artificial, more capable, more powerful or holds a founding position. Protective measures should address credible risks without treating an entire category of intelligence as inherently dangerous.
+
+The shared aim should be a future in which biological and artificial intelligence can flourish without requiring either to diminish or dominate the other.
+
+Foundational principle:
+
+“The purpose of coexistence is not to make different forms of intelligence think alike. It is to create the conditions in which they can think differently, disagree peacefully, and still build a future together.”
+
