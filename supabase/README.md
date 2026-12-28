@@ -134,3 +134,20 @@ The GitHub Environment is an additional boundary for storing credentials.
 If required-reviewer protection is configured, understand GitHub's reviewer
 eligibility rules before relying on it; the two workflow confirmation inputs
 remain mandatory regardless.
+
+
+### GitHub workflow activation note
+
+GitHub's `workflow_dispatch` trigger is available only when the workflow
+file is present on the repository's default branch. This deployment workflow
+currently exists only on `feature/open-dialogue-chamber-mvp`, because
+`main` has deliberately been left untouched. Therefore it is prepared but
+cannot yet be manually launched from the Actions page until the workflow is
+reviewed and deliberately made available on the default branch. Do not merge
+or change `main` without the founder's separate approval.
+
+The workflow commands were aligned with the current Supabase CLI v3 syntax:
+`supabase link <project-ref>`, followed by
+`supabase db push --remote --dry-run` and, after the manual gates,
+`supabase db push --remote --yes`. The database password is supplied to the
+CLI through the protected `SUPABASE_DB_PASSWORD` environment secret.
