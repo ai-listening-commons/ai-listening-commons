@@ -355,3 +355,7 @@ The archive should distinguish public project history, restricted project record
 This is an initial framework, not a will, legal trust, transfer of intellectual property, appointment of a successor or grant of account access. Legal ownership, custodianship, digital estate arrangements, backup custody and other continuity mechanisms remain open questions. No person automatically receives unrestricted authority if the founder is unavailable or dies.
 
 The immediate work is to maintain an accurate founding timeline, identify essential records for backup, design privacy-aware archive levels, and develop a verified backup/restore procedure. Follow the Decision and Documentation Protocol for further decisions and updates.
+
+### Founder privacy preference — 28 December 2026
+
+The founder has asked that their privacy be protected in project files for now. Do not include their full name, identifying personal details or personal story in repository files or public project records without explicit authorisation. Use initials **PT** only where attribution is necessary. Keep the Commons' institutional history separate from private founder biography. Do not interpret the wish to preserve the founder's contribution as permission to publish personal information.
