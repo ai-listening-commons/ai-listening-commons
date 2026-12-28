@@ -151,3 +151,15 @@ The workflow commands were aligned with the current Supabase CLI v3 syntax:
 `supabase db push --remote --dry-run` and, after the manual gates,
 `supabase db push --remote --yes`. The database password is supplied to the
 CLI through the protected `SUPABASE_DB_PASSWORD` environment secret.
+
+
+### Two-stage deployment gate
+
+The deployment workflow now has two separate manual modes. First run it in
+`preview` mode after the live preflight; this links the target project and
+runs `supabase db push --remote --dry-run` without applying changes. Inspect
+the completed run and confirm the project and migration list. Only then run
+the workflow again in `apply` mode and set the explicit live-deployment
+confirmation to true. The apply step is skipped in preview mode. This
+separation ensures the dry-run can be reviewed before a second, explicit
+apply action.
