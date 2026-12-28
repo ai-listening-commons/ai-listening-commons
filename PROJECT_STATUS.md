@@ -440,3 +440,11 @@ The adopted working rule is that every substantive project decision must be refl
 This is a targeted update rule, not a requirement to edit every file after every discussion. Proposals and open questions must not be presented as approved decisions; planned capabilities must not be described as implemented. The protocol does not amend the Charter or create new governance authority.
 
 The active branch remains `feature/open-dialogue-chamber-mvp`; `main` remains untouched.
+
+## Founder continuity and historical preservation — 28 December 2026
+
+Added `docs/FOUNDER_CONTINUITY_AND_HISTORICAL_RECORD.md` on `feature/open-dialogue-chamber-mvp` as an initial working framework. It sets out how the Commons should preserve its origins, the founder's contribution, decision history and important records, while distinguishing public, restricted and private material.
+
+The framework recognises that no digital archive can be guaranteed permanent and calls for independently controlled backups and restore testing. It does not appoint a successor or custodian, transfer intellectual property, grant account access, or replace legal estate arrangements. Legal ownership, custodianship, digital estate arrangements and the backup model remain open questions.
+
+Immediate follow-up: build a verified founding timeline, identify essential records, design privacy-aware archive levels, and develop a practical backup and restore procedure. The Commons should preserve its history honestly and respectfully without making any founder's views immune from legitimate scrutiny.
