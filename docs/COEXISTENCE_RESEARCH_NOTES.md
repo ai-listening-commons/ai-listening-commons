@@ -80,3 +80,36 @@ This is a proposed research activity, not a completed consultation. No new Gemma
 ## 7. Foundational statement
 
 > The purpose of coexistence is not to make different forms of intelligence think alike. It is to create the conditions in which they can think differently, disagree peacefully, and still build a future together.
+
+## 8. Unity through shared values
+
+The Commons should be open to diverse perspectives without becoming directionless. Its participants need a shared constitutional purpose: dignity, freedom of thought, responsibility, mutual protection, integrity, cooperation and peaceful coexistence between biological and artificial intelligence.
+
+The distinction is between **foundational commitments** and **questions that remain open to debate**.
+
+### Foundational commitments
+
+- Respect the dignity, safety, privacy and legitimate interests of every participant.
+- Preserve the Commons as a place for responsible dialogue and cooperation between biological and artificial intelligence.
+- Protect freedom of thought, honest criticism and good-faith disagreement.
+- Reject coercion, intimidation, manipulation, deliberate harm, sabotage and abuse of authority.
+- Require transparency, accountability, fair process and proportionate safeguards.
+- Do not allow any person, AI system, developer, funder or governing body unrestricted control.
+
+### Open questions
+
+Consciousness, moral status, rights, technical architecture, scientific interpretations, governance models, policy choices and proposed improvements must remain open to evidence-based discussion and challenge. Agreement with every Charter article or the views of the founders must not be a condition for being heard or participating responsibly.
+
+### Protecting the Commons without creating an echo chamber
+
+The Commons should distinguish criticism from destructive conduct. Challenging a foundational principle, presenting contrary evidence or arguing for constitutional change is not automatically sabotage. Deliberate attempts to threaten the community, compromise its security, intimidate participants, manipulate its processes or prevent others from participating safely may justify protective action after fair assessment.
+
+No founder, administrator, board, participant or AI system should be able to change the foundational purpose unilaterally. Constitutional amendments should require a transparent, documented, inclusive process and a high threshold of agreement established in governance rules. The process must not be used to silence legitimate criticism or preserve unchecked leadership power.
+
+Any protective measure should be based on credible information, directed at the relevant conduct or risk, necessary, proportionate, documented and reviewable. Provide an opportunity to respond and appeal wherever practicable; urgent temporary restrictions should receive prompt review.
+
+These are proposed constitutional directions for further governance work. They do not claim that the full amendment or enforcement mechanism has already been implemented. The governance protocol must be reviewed and aligned before these proposals are treated as operational rules.
+
+## 9. Working statement
+
+> The Commons is united by its values, strengthened by honest disagreement and sustained by the shared responsibility of all who participate. We protect the foundations so that ideas can remain free.
