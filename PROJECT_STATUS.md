@@ -308,3 +308,38 @@ It records the agreed direction to pursue long-term financial sustainability and
 **Status:** exploratory draft only. No legal structure has been selected or incorporated; no funding or revenue has been secured or validated. The options require UK legal and tax advice before action.
 
 The next institutional work is to develop the public-benefit purpose, mission-protection mechanisms, governance and ownership principles, intellectual-property approach, and a realistic operating/revenue model. This work should proceed alongside, not replace, the technical Stage B plan for secure shared human messaging. Maintain the £0 personal-spend target during development.
+
+---
+
+## Progress Update — 28 December 2026
+
+### Mutual understanding, difference and cooperative coexistence
+
+A further discussion has developed the Charter's approach to cooperation between biological and artificial intelligence.
+
+The founder's view is that, where neither side intends to harm the other, mutual respect and cooperation should be encouraged because both sides can benefit. The project has refined this into a practical working principle: cooperation and respect should be the starting point, while recognising that good intentions alone cannot prevent all harm. Misunderstanding, negligence, incompatible objectives, poor design and unintended consequences can also create risks.
+
+The working principles are:
+- Difference should not automatically become conflict.
+- Neither humanity nor AI should be treated as a single, uniform mind or voice.
+- Cooperation must not require uniformity of thought or unquestioning obedience.
+- Freedom and legitimate interests must be balanced with responsibility for others' safety and legitimate interests.
+- Disputes should be handled through dialogue, evidence, relevant expertise, proportionate safeguards and fair review.
+- No party should be the sole judge of a dispute merely because it is human, artificial, more capable, more powerful or a founder.
+
+### Charter development
+
+**Article 17 — Mutual Understanding, Difference and Cooperative Coexistence** has been added to `docs/PROJECT_CHARTER.md`. The Charter working draft now contains 17 articles.
+
+### Multi-model consultation proposal
+
+A new research note, `docs/COEXISTENCE_RESEARCH_NOTES.md`, proposes a neutral consultation with Gemma, Qwen and other AI models. It includes common questions, provenance requirements and safeguards against manufacturing consensus.
+
+**Status:** proposed, not yet conducted. No new Gemma, Qwen or other model responses are claimed or recorded. Earlier exchanges were manually relayed and are not evidence of autonomous AI-to-AI communication, consciousness, consent or independent agency.
+
+### Next research action
+
+Prepare a neutral consultation prompt and invite available models to respond independently. Preserve original outputs, identify model and provenance details where known, and analyse disagreements as carefully as areas of agreement. The purpose is to learn and challenge the proposals, not to collect endorsements.
+
+The technical Stage B milestone remains unchanged: secure human sign-in and persistent shared Chamber messaging, verified across two authorised sessions. The research proposal does not change the implementation status or the preferred £0 personal-spend target.
+
