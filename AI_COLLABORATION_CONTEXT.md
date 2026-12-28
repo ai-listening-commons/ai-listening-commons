@@ -410,3 +410,14 @@ unexpected existing target tables or unclear data.
 secrets not yet configured; live preflight not yet reviewed; deployment not
 run; live Supabase database unchanged by this work. The `main` branch
 remains untouched.
+
+
+### Deployment workflow activation limitation
+
+The deployment workflow uses GitHub's manual `workflow_dispatch` trigger.
+GitHub requires that trigger's workflow file to be present on the repository's
+default branch before it can be dispatched. The workflow currently exists
+only on `feature/open-dialogue-chamber-mvp`; it is prepared but not yet
+launchable from the Actions page. Do not merge it or change `main` without
+the founder's separate approval. The CLI commands were updated to current
+Supabase CLI v3 syntax (`link <ref>`, `db push --remote`).
