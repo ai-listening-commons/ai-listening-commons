@@ -511,3 +511,12 @@ Outstanding requirements before any live deployment:
 The deployment workflow has not been run. No credentials have been supplied
 to or stored by the assistant. The Supabase GitHub repository integration
 does not itself deploy migrations. The `main` branch remains untouched.
+
+
+**Activation limitation:** GitHub requires a `workflow_dispatch` workflow
+to exist on the repository's default branch before it can be manually
+dispatched. This workflow currently exists only on the development branch.
+It is therefore prepared but not yet launchable from the Actions page.
+Making it available on `main` requires a separate review and explicit
+approval; no merge or main-branch change has been made. The workflow uses
+current Supabase CLI v3 remote-target syntax.
