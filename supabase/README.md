@@ -85,3 +85,8 @@ documentation alone.
 Before applying `20261228000100_commons_core.sql`, run the read-only query in `preflight/20261228_commons_core_preflight.sql` through the Supabase SQL Editor. It reports row counts, NULLs in columns that the migration will make required, orphaned conversation creator references, and whether `messages` or `audit_records` already exist. The query makes no changes. Review the complete result first; any non-zero NULL/orphan check or an unexpected existing target table requires investigation before migration. The query has not yet been run against the live project.
 
 Enabling the Supabase GitHub integration does not by itself execute database migrations. The Migrations page's CLI workflow remains a separate deployment mechanism. Do not run the core migration until the preflight is reviewed and the change is explicitly approved.
+
+
+## Automated migration test
+
+The workflow `.github/workflows/test-supabase-migration.yml` runs a migration test in a disposable PostgreSQL 17 database. It creates fixture starter tables, applies the core migration, and verifies that `messages` and `audit_records` exist, RLS is enabled on all four tables, and no client policies have been added. It runs on relevant pushes and pull requests and supports manual dispatch. It does not connect to the live Supabase project, deploy schema changes, or require Supabase secrets. The workflow is prepared but its first run must be checked before treating the test as passing.
