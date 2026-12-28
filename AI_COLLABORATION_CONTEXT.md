@@ -421,3 +421,15 @@ only on `feature/open-dialogue-chamber-mvp`; it is prepared but not yet
 launchable from the Actions page. Do not merge it or change `main` without
 the founder's separate approval. The CLI commands were updated to current
 Supabase CLI v3 syntax (`link <ref>`, `db push --remote`).
+
+
+### Two-stage deployment gate
+
+The deployment workflow now has two separate manual modes. First run it in
+`preview` mode after the live preflight; this links the target project and
+runs `supabase db push --remote --dry-run` without applying changes. Inspect
+the completed run and confirm the project and migration list. Only then run
+the workflow again in `apply` mode and set the explicit live-deployment
+confirmation to true. The apply step is skipped in preview mode. This
+separation ensures the dry-run can be reviewed before a second, explicit
+apply action.
