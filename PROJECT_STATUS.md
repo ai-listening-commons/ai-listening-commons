@@ -452,3 +452,19 @@ Immediate follow-up: build a verified founding timeline, identify essential reco
 ### Founder privacy preference — 28 December 2026
 
 The founder has asked that their privacy be protected in project files for now. Repository and public project records must not include the founder's full name, identifying personal details or personal story without explicit authorisation. Use initials **PT** only where attribution is necessary. Preserve project history without disclosing private biography.
+
+
+---
+
+## Supabase migration foundation prepared — 28 December 2026
+
+On `feature/open-dialogue-chamber-mvp`, a versioned SQL migration and setup guide have been added:
+
+- `supabase/migrations/20261228000100_commons_core.sql`
+- `supabase/README.md`
+
+The migration is designed to align the two starter tables created manually in the Supabase dashboard, add `messages` and `audit_records`, establish core relationships and indexes, and enable Row Level Security on all four tables. It deliberately creates no permissive client policies: ordinary client access remains blocked until Supabase Auth identity mapping, conversation membership and tested access policies are designed.
+
+**Status: prepared in GitHub; not yet applied to Supabase and not tested against the live project.** The existing Supabase project may contain starter tables with nullable/default settings that differ from the target schema. Before applying, inspect for existing rows, NULLs in fields that will become required, and orphaned creator references; back up any data that must be retained. The migration is transactional and should roll back on failure.
+
+No GitHub Actions deployment, Supabase CLI connection, project secret or automatic deployment has been configured. The next step is a careful live-project preflight and a user-approved application of the migration. Do not ask the user to expose passwords or API keys.
