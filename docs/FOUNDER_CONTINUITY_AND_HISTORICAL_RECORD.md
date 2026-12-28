@@ -94,3 +94,7 @@ This is an initial working framework. It does not create a successor role, appoi
 Its principles and proposed actions should be reviewed as the Commons develops. Any substantive decisions must follow the Decision and Documentation Protocol.
 
 **Foundational commitment:** The Commons should remember its origins honestly, respect the people who helped create it, and remain capable of continuing responsibly beyond any one person's lifetime.
+
+## 10. Founder privacy preference — 28 December 2026
+
+The founder has asked that their privacy be protected in project files for now. Do not add the founder's full name, identifying personal details or personal story to repository files or public project records unless the founder explicitly authorises that specific disclosure. Use the initials **PT** only where attribution is necessary. Keep the institutional history of the Commons separate from private biographical material. This preference can be revisited only with the founder's explicit agreement.
