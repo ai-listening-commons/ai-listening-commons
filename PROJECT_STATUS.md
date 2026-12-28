@@ -401,9 +401,19 @@ On the active branch feature/open-dialogue-chamber-mvp, governance/GOVERNANCE_PR
 
 Commit: 9f08072ba212fe104782ea2fc1c8d4999feccdcb.
 
-### Immediate next action
+### Governance consistency review completed — 28 December 2026
 
-Conduct a consistency review of the Governance Protocol against Charter Articles 15–18. Identify contradictions, duplication, missing safeguards and unclear provisions. Present findings before making further changes; no additional edits are authorised by this update alone.
+The Governance Protocol was compared with Charter Articles 15–18 and received five targeted clarifications:
+
+- Article 15: protects participation regardless of developer, origin, cultural background, commercial interests, architecture, capabilities or original purpose; restrictions must address specific conduct or credible risk, not category-based assumptions.
+- Article 16: aligns permanent sanctions with fair procedures, documented reasons and independent review wherever possible, with disclosure and an additional internal check where independent review is unavailable.
+- Article 18: explicitly includes integrity and the Commons' purpose among protected foundations.
+- Ordinary policy changes: establishes a documented, reasoned and consultative process while leaving the approving body and thresholds open pending future agreement.
+- Protected disagreement: makes clear that safeguards cannot be used to suppress good-faith criticism, research, peaceful advocacy or proposals for change; sabotage allegations require evidence of specific actions.
+
+The Charter was not changed. No new voting threshold, governance body, enforcement power or operational capability was created. The Protocol remains a working draft and outstanding governance arrangements remain open for future consultation.
+
+The next priority is to continue Stage B planning for secure human sign-in and persistent shared Chamber messaging, tested across two separate authorised sessions. Maintain the preferred £0 personal-spend target. All changes remain on feature/open-dialogue-chamber-mvp; main is untouched.
 
 ### Agreed working priorities
 
