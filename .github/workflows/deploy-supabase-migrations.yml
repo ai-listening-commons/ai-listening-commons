@@ -70,14 +70,12 @@ jobs:
       - name: Link the intended Supabase project
         shell: bash
         run: |
-          supabase link \
-            --project-ref "$SUPABASE_PROJECT_REF" \
-            --password "$SUPABASE_DB_PASSWORD"
+          supabase link "$SUPABASE_PROJECT_REF"
 
       - name: Preview pending migrations
         shell: bash
-        run: supabase db push --linked --dry-run
+        run: supabase db push --remote --dry-run
 
       - name: Apply approved migrations to Supabase
         shell: bash
-        run: supabase db push --linked --yes
+        run: supabase db push --remote --yes
