@@ -478,3 +478,36 @@ A read-only SQL check was added at `supabase/preflight/20261228_commons_core_pre
 ### Automated migration test workflow prepared — 28 December 2026
 
 A GitHub Actions workflow was added at `.github/workflows/test-supabase-migration.yml` and verified on the development branch. It creates a disposable PostgreSQL 17 test database, builds fixture versions of the known starter tables, applies the core migration to that disposable database, and checks that the two new tables exist, RLS is enabled on all four tables, and no client policies were introduced. It runs on relevant pushes/pull requests and can be manually dispatched. It does not connect to or modify the live Supabase project and requires no Supabase secrets. The workflow has been created but its first GitHub Actions run has not yet been observed; therefore it is prepared, not yet proven passing. Live database preflight remains a separate required step.
+
+
+
+### Automated migration test — successful run verified, 28 December 2026
+
+The GitHub Actions run for `.github/workflows/test-supabase-migration.yml`
+completed successfully (run 52314926019). Its job steps confirm that the
+workflow created the disposable PostgreSQL fixture, applied the core
+migration, and passed the schema/RLS/no-client-policy checks. This validates
+the migration against the test fixture only; it does not validate or change
+the live Supabase database.
+
+### Manual Supabase deployment workflow — prepared, not configured or run
+
+A second workflow was added at
+`.github/workflows/deploy-supabase-migrations.yml`. It is manually
+triggered, restricted to `feature/open-dialogue-chamber-mvp`, requires
+explicit confirmation of the live preflight and deployment, uses the
+`supabase-production` GitHub Environment, previews pending migrations and
+then applies them using the Supabase CLI.
+
+Outstanding requirements before any live deployment:
+- Create the GitHub Environment `supabase-production`.
+- Add `SUPABASE_ACCESS_TOKEN` and `SUPABASE_DB_PASSWORD` as Environment
+  secrets in GitHub Settings; never share either secret in chat or commit it.
+- Run and review the read-only live database preflight in Supabase SQL Editor.
+- Back up any existing records that must be retained.
+- Review the workflow dry-run output and explicitly approve the live apply.
+
+**Current live status:** the migration has not been applied to Supabase.
+The deployment workflow has not been run. No credentials have been supplied
+to or stored by the assistant. The Supabase GitHub repository integration
+does not itself deploy migrations. The `main` branch remains untouched.
