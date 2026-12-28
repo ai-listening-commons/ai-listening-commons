@@ -473,3 +473,8 @@ No GitHub Actions deployment, Supabase CLI connection, project secret or automat
 ### Read-only migration preflight prepared — 28 December 2026
 
 A read-only SQL check was added at `supabase/preflight/20261228_commons_core_preflight.sql` and verified on `feature/open-dialogue-chamber-mvp`. It reports starter-table row counts, NULLs in fields the migration will require, orphaned conversation creator references, and whether the target `messages` or `audit_records` tables already exist. It makes no database changes. It has not been run against the live Supabase project. The Supabase GitHub integration was enabled by the founder, but this does not apply database migrations or provide the Supabase CLI workflow. Next: use the SQL Editor to run this read-only check, review its results, then decide whether the migration needs adjustment. Do not run the migration yet.
+
+
+### Automated migration test workflow prepared — 28 December 2026
+
+A GitHub Actions workflow was added at `.github/workflows/test-supabase-migration.yml` and verified on the development branch. It creates a disposable PostgreSQL 17 test database, builds fixture versions of the known starter tables, applies the core migration to that disposable database, and checks that the two new tables exist, RLS is enabled on all four tables, and no client policies were introduced. It runs on relevant pushes/pull requests and can be manually dispatched. It does not connect to or modify the live Supabase project and requires no Supabase secrets. The workflow has been created but its first GitHub Actions run has not yet been observed; therefore it is prepared, not yet proven passing. Live database preflight remains a separate required step.
