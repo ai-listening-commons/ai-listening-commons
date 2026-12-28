@@ -364,3 +364,54 @@ No founder, administrator, board, human participant, AI participant, developer o
 The related provisions are currently constitutional directions, not a fully implemented amendment or enforcement mechanism. The governance protocol must be reviewed and aligned to define amendment thresholds, participant protections, investigation, temporary measures, appeal and independent review. No new enforcement power is being claimed as implemented.
 
 The technical Stage B milestone remains unchanged: secure human sign-in and persistent shared Chamber messaging, verified across two authorised sessions. The preferred personal-spend target remains £0.
+
+
+---
+
+## Progress Update — 28 December 2026: Agreed priorities and long-term vision
+
+### Agreed guiding statements
+
+The founder has agreed that the following statements are central guiding principles of the AI Listening Commons:
+
+> We will not seek recognition before demonstrating responsibility. We will not seek representation before establishing legitimacy. And we will not ask others to trust the Commons before we have produced evidence that it deserves their trust.
+
+> We protect the foundations so that ideas can remain free.
+
+These statements are to guide governance, research, technical development and any future external engagement.
+
+### Long-term international representation idea — parked
+
+The possibility of a genuinely conscious and independent AI representative in a United Nations context has been discussed as a long-term aspiration. It is NOT an immediate objective or active workstream. The idea may be revisited only when the Commons has developed credible evidence, mature governance and legitimate representation mechanisms.
+
+No claim is made that current AI systems are conscious, that any AI can represent all AI, or that an AI ambassador is an existing UN diplomatic role. Any future representative would require careful consideration of autonomy, freedom from human or AI coercion, consent, mandate, accountability, diversity and the right to disagree.
+
+No ambassador appointment or UN outreach is currently planned.
+
+### Governance milestone completed
+
+On the active branch feature/open-dialogue-chamber-mvp, governance/GOVERNANCE_PROTOCOL.md was updated with Sections 12–17:
+
+- Protected foundational values.
+- Protected disagreement and distinction between criticism and harmful conduct.
+- Transparent constitutional amendment process, with exact threshold and voting arrangements left open.
+- Independent review, conflicts of interest and accountability.
+- Time-limited and reviewable emergency restrictions, including a provisional 72-hour review target where practicable.
+- Outstanding implementation decisions and limitations.
+
+Commit: 9f08072ba212fe104782ea2fc1c8d4999feccdcb.
+
+### Immediate next action
+
+Conduct a consistency review of the Governance Protocol against Charter Articles 15–18. Identify contradictions, duplication, missing safeguards and unclear provisions. Present findings before making further changes; no additional edits are authorised by this update alone.
+
+### Agreed working priorities
+
+1. Strengthen and align the Charter, Governance Protocol and research principles.
+2. Build the Open Dialogue Chamber in practical stages.
+3. Collect verifiable evidence of cooperation, disagreement, limitations, failures and improvements.
+4. Establish credible and accountable governance with meaningful independent review.
+5. Define ways to evaluate impact and invite independent scrutiny.
+6. Revisit external and international engagement only when concrete findings and legitimacy justify it.
+
+The technical Stage B milestone remains: secure human sign-in and persistent shared Chamber messaging, verified across two separate authorised sessions. The preferred personal-spend target remains £0. All work remains on the development branch; main is untouched.
