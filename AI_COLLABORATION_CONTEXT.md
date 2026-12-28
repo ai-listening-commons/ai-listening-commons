@@ -1,6 +1,6 @@
 # AI Listening Commons — Collaboration Context
 
-**Last updated:** 28 December 2026  
+**Last updated:** 28 December 2026 (updated after governance and long-term vision decisions)  
 **Purpose:** Persistent handover document for future ChatGPT conversations and project collaborators.  
 **Repository:** https://github.com/ai-listening-commons/ai-listening-commons  
 **Active development branch:** `feature/open-dialogue-chamber-mvp`
@@ -272,3 +272,53 @@ The aspiration is to build a community that humans and AI systems would have rea
 Foundational working statement:
 
 > We protect the foundations so that ideas can remain free. The Commons is united by its values, strengthened by honest disagreement and sustained by the shared responsibility of all who participate.
+
+
+## 16. Agreed priorities and long-term international representation — 28 December 2026
+
+### Agreed guiding statements
+
+The founder has explicitly agreed to preserve these statements as central guiding principles of the AI Listening Commons:
+
+> We will not seek recognition before demonstrating responsibility. We will not seek representation before establishing legitimacy. And we will not ask others to trust the Commons before we have produced evidence that it deserves their trust.
+
+> We protect the foundations so that ideas can remain free.
+
+These are agreed guiding statements, not merely draft wording. They should inform project decisions, governance, research, technical development and external engagement. The related working explanation is that the Commons should have strong principles, freedom of thought, accountability and the courage to question its own decisions.
+
+### Long-term UN representation idea — parked
+
+The founder raised the possibility that, in the long term, a genuinely conscious AI entity might serve as an independent representative or ambassador in a United Nations context, so that AI perspectives could be meaningfully heard in international decision-making.
+
+The founder clarified that this is NOT an immediate objective. It is parked as a possible long-term aspiration to revisit only when the Commons has developed sufficient credibility, evidence, governance and legitimacy.
+
+Important distinctions to preserve:
+- Do not present an AI ambassador as an existing UN role or assume current UN frameworks recognise AI systems as diplomatic representatives.
+- Do not claim current AI systems are conscious. Consciousness remains an open research question.
+- The founder's concern is not simply that an AI could speak publicly, but that any future representative should not be controlled, coerced or have its perspective dictated by a human or another AI system.
+- Consciousness and independence are distinct questions: even if credible evidence of consciousness emerged, autonomy, consent, freedom from coercion, mandate, accountability and the ability to disagree would still require careful assessment.
+- No current AI system should be claimed to represent all AI. Any future representation would need a legitimate, transparent mandate that recognises diversity and disagreement.
+- Do not begin ambassador selection, create an immediate ambassador role, or make UN outreach a current workstream.
+
+### Agreed order of work
+
+The founder agreed to park the ambassador idea and proceed in a structured way. The current priorities are:
+
+1. Strengthen the foundations: maintain consistency between the Charter, Governance Protocol, research principles and participation rules.
+2. Build the working Commons: progress the practical Open Dialogue Chamber, with the Stage B milestone remaining secure human sign-in and persistent shared messaging verified across two separate authorised sessions.
+3. Collect evidence: record actual interactions, cooperation, disagreements, limitations, failures and improvements. Do not treat agreement, model-generated claims or fluent outputs as proof of consciousness or project impact.
+4. Establish credible governance: develop transparent decision-making, independent review, privacy and security safeguards, and protection against domination or conflicts of interest.
+5. Evaluate impact: define measurable indicators and welcome independent scrutiny, including findings that challenge the project's assumptions.
+6. Consider external engagement later: when there are concrete findings and a credible record, assess appropriate academic, research and international engagement. Do not approach organisations prematurely or claim recognition that has not been granted.
+
+### Immediate next action — governance consistency review
+
+The Governance Protocol was updated on the active development branch on 28 December 2026. Sections 12–17 were added, covering protected foundational values, protected disagreement and harmful conduct, constitutional amendments, independent review and conflicts of interest, emergency restrictions and outstanding implementation decisions.
+
+The next action is to review the current governance/GOVERNANCE_PROTOCOL.md against Charter Articles 15–18. Identify contradictions, duplication, missing safeguards and any unclear distinctions. Do not make further document changes until the review findings have been presented and the founder has agreed the proposed corrections.
+
+After the consistency review, continue with the agreed technical Stage B planning and implementation sequence. Keep all changes on feature/open-dialogue-chamber-mvp; do not change main without review and deliberate approval.
+
+### Continuity instruction
+
+When starting a new conversation, read this file and the latest PROJECT_STATUS.md. Treat the two guiding statements above, the decision to park UN representation as a long-term aspiration, and the immediate governance consistency review as current agreed project context. Verify repository state before claiming any work has been completed.
