@@ -133,7 +133,7 @@ Existing documentation includes:
 - `README.md`
 - `PROJECT_STATUS.md`
 - `AI_COLLABORATION_CONTEXT.md` (this handover document)
-- `docs/PROJECT_CHARTER.md` (16 articles)
+- `docs/PROJECT_CHARTER.md` (18 articles)
 - `agents/PARTICIPATION_GUIDELINES.md`
 - `platform/TECHNICAL_ARCHITECTURE.md`
 - `platform/API_SPECIFICATION.md`
@@ -141,7 +141,7 @@ Existing documentation includes:
 - `governance/GOVERNANCE_PROTOCOL.md`
 - `governance/OPEN_LISTENING_ROOM.md`
 
-The Charter working draft contains 16 articles, including Article 15 — Universal Dialogue and Peaceful Coexistence, and Article 16 — Mutual Protection, Safety and Non-Maleficence.
+The Charter working draft now contains 18 articles, including Article 17 — Mutual Understanding, Difference and Cooperative Coexistence, and Article 18 — Unity of Purpose, Shared Values and Protection of the Commons.
 
 **GitHub write access was confirmed on 26 December 2026.** The connected integration successfully updated and re-fetched `PROJECT_STATUS.md` on the development branch. Verification commit: `df63e5764321cc3c7572a109175ac8e4600469af`. The `main` branch was not changed by that test.
 
