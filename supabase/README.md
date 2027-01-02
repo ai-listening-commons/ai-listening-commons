@@ -76,8 +76,11 @@ workflows or AI connectors.
 5. Add automated schema checks and access-control tests before enabling
    unattended deployment.
 
-No deployment automation or live Supabase connection is configured by this
-documentation alone.
+No live Supabase deployment has been run. The GitHub Environment
+`supabase-production` has been created and the `SUPABASE_ACCESS_TOKEN`
+Environment secret has been added by the repository owner; the
+`SUPABASE_DB_PASSWORD` Environment secret is still pending. Secret values
+must never be recorded in this documentation.
 
 
 ## Read-only preflight before the first migration
@@ -102,11 +105,13 @@ confirmations (live preflight completed and live deployment approved), uses
 the `supabase-production` GitHub Environment, previews pending migrations,
 and then applies them using the Supabase CLI.
 
-Before this workflow can run successfully, a repository administrator must
-create the GitHub Environment named `supabase-production` and add these
-Environment secrets in GitHub Settings → Environments:
+Before this workflow can run successfully, the GitHub Environment named
+`supabase-production` must contain these Environment secrets in GitHub
+Settings → Environments:
 
-- `SUPABASE_ACCESS_TOKEN`: a Supabase personal access token.
+- `SUPABASE_ACCESS_TOKEN`: a Supabase personal access token scoped to the
+  intended project. Avoid legacy full-account tokens and unnecessary
+  Management API permissions.
 - `SUPABASE_DB_PASSWORD`: the database password for the intended Supabase
   project.
 
@@ -124,10 +129,9 @@ if any existing records need to be retained.
 
 The first deployment must be treated as a controlled operation. After the
 workflow is configured, inspect its dry-run output and confirm the target
-project before allowing the apply step. The workflow has been added to GitHub
-but has **not** been run against the live Supabase project. No secrets have
-been created or supplied by the assistant, and no live database changes have
-been made. The successful disposable-database test is separate from this
+project before allowing the apply step. The workflow has been added to GitHub but has **not** been run against the
+live Supabase project. The assistant has not received or handled any secret
+values, and no live database changes have been made. The successful disposable-database test is separate from this
 deployment workflow.
 
 The GitHub Environment is an additional boundary for storing credentials.
@@ -138,19 +142,24 @@ remain mandatory regardless.
 
 ### GitHub workflow activation note
 
-GitHub's `workflow_dispatch` trigger is available only when the workflow
-file is present on the repository's default branch. This deployment workflow
-currently exists only on `feature/open-dialogue-chamber-mvp`, because
-`main` has deliberately been left untouched. Therefore it is prepared but
-cannot yet be manually launched from the Actions page until the workflow is
-reviewed and deliberately made available on the default branch. Do not merge
-or change `main` without the founder's separate approval.
+The workflow file is present on the default branch from the previously
+approved initial merge, so GitHub's `workflow_dispatch` trigger is available.
+The default-branch copy is older (it still uses the legacy setup action).
+The reviewed, updated copy is on
+`feature/open-dialogue-chamber-mvp`. When manually dispatching, select that
+feature branch so GitHub runs the updated copy. Do not merge or change
+`main` without the founder's separate approval.
 
-The workflow commands were aligned with the current Supabase CLI v3 syntax:
-`supabase link <project-ref>`, followed by
-`supabase db push --remote --dry-run` and, after the manual gates,
-`supabase db push --remote --yes`. The database password is supplied to the
-CLI through the protected `SUPABASE_DB_PASSWORD` environment secret.
+The workflow now uses the Supabase CLI v3 direct-remote pattern:
+`supabase db push --remote="$SUPABASE_PROJECT_REF" --dry-run` for preview,
+followed by `supabase db push --remote="$SUPABASE_PROJECT_REF" --yes` only
+after the separate apply approval. It does not run `supabase link`; this
+avoids the extra Management API permissions that `supabase link` requires.
+The workflow runs `supabase init` on the temporary GitHub Actions runner to
+create CLI configuration for that run; no generated configuration is
+committed. The database password is supplied only to the CLI steps through
+the protected `SUPABASE_DB_PASSWORD` environment secret. The Supabase CLI
+is pinned to version 3.8.0 for repeatability.
 
 
 ### Two-stage deployment gate
