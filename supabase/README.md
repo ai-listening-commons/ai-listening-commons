@@ -95,7 +95,7 @@ Enabling the Supabase GitHub integration does not by itself execute database mig
 The workflow `.github/workflows/test-supabase-migration.yml` runs a migration test in a disposable PostgreSQL 17 database. It creates fixture starter tables, applies the core migration, and verifies that `messages` and `audit_records` exist, RLS is enabled on all four tables, and no client policies have been added. It runs on relevant pushes and pull requests and supports manual dispatch. It does not connect to the live Supabase project, deploy schema changes, or require Supabase secrets. The workflow is prepared but its first run must be checked before treating the test as passing.
 
 
-## Manual production deployment workflow — prepared 28 December 2026
+## Manual production deployment workflow — reviewed 2 January 2027
 
 A manual GitHub Actions workflow is now prepared at
 `.github/workflows/deploy-supabase-migrations.yml`. It is restricted to
@@ -165,10 +165,10 @@ is pinned to version 3.8.0 for repeatability.
 ### Two-stage deployment gate
 
 The deployment workflow now has two separate manual modes. First run it in
-`preview` mode after the live preflight; this links the target project and
-runs `supabase db push --remote --dry-run` without applying changes. Inspect
-the completed run and confirm the project and migration list. Only then run
-the workflow again in `apply` mode and set the explicit live-deployment
-confirmation to true. The apply step is skipped in preview mode. This
-separation ensures the dry-run can be reviewed before a second, explicit
-apply action.
+`preview` mode after the live preflight; it targets the project explicitly
+with `supabase db push --remote="$SUPABASE_PROJECT_REF" --dry-run` and does
+not apply changes. Inspect the completed run and confirm the target project
+and migration list. Only then run the workflow again in `apply` mode and
+set the explicit live-deployment confirmation to true. The apply step is
+skipped in preview mode. This separation ensures the dry-run can be reviewed
+before a second, explicit apply action.
